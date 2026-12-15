@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** Analysis of IFRS 18 *Presentation and Disclosure in Financial Statements* and its implications for Saher
-**Status:** Draft 2 for review (Round 2), 16 December 2026
+**Status:** Draft 3 for review (Round 3), 16 December 2026
 **Word count:** The 2,000–3,000-word length applies to the written content of Sections 1–11. It excludes tables, the References and the Could Not Verify list.
 **Figures:** Rs million, year ended 30 June 2026, as given in the ICAP assignment brief (ICAP, 2026, pp. 6–7). Saher is a fictional company.
 
@@ -59,13 +59,11 @@ It also amends IAS 7 [Req: IAS 7.18(b), 33A, 34A].
 **Effective date.**
 - IFRS 18 applies to annual reporting periods beginning on or after 1 January 2027. Earlier application is permitted but must be disclosed [Req: IFRS 18.C1].
 - **Pakistan.** SECP issued S.R.O. 2444(I)/2025, dated Islamabad, 12 December 2025 [Req: SECP, 2025, p. 1].
-  - It was issued under section 510, read with section 225(1), of the Companies Act, 2017.
-  - It modifies S.R.O. 633(I)/2014 of 10 July 2014.
-  - It provides that IAS 1, as referred to in that notification, "shall be replaced with" IFRS 18, to be followed for annual reporting periods beginning on or after 1 January 2027.
-  - Its proviso allows only unlisted subsidiaries without public accountability to follow IFRS 19. As a listed company, Saher cannot use IFRS 19 [Analysis].
-  - SECP's register shows an upload date of 18/12/2025. The notification itself is dated 12 December 2025, which agrees with the KPMG report quoted in the assignment (ICAP, 2026, p. 5).
-  - [Analysis] The S.R.O. does not mention early application. Any early adoption by Saher should first be cleared with SECP and the auditors.
-- ICAP's Accounting Standards Board is reported to have recommended adoption from 1 January 2027, approved by the ICAP Council in August 2025 (ICAP, 2026, p. 5, citing ICAP *Reports of the Boards 2025*, pp. 162–163; not independently opened).
+  - Issued under section 510, read with section 225(1), of the Companies Act, 2017, it amends S.R.O. 633(I)/2014 so that IAS 1 "shall be replaced with" IFRS 18 for annual periods beginning on or after 1 January 2027.
+  - Only unlisted subsidiaries without public accountability may use IFRS 19, so Saher, as a listed company, cannot [Analysis].
+  - The 18/12/2025 date on SECP's register is the upload date.
+  - [Analysis] The S.R.O. does not mention early application, so any early adoption should first be cleared with SECP and the auditors.
+- **ICAP.** After consultations in Karachi, Lahore and Islamabad, ICAP's Accounting Standards Board recommended adopting IFRS 18 from the IASB's effective date of 1 January 2027. The ICAP Council approved this in August 2025 and recommended the standard to SECP (ICAP, 2025, pp. 162–163).
 
 **Application to Saher [Analysis].**
 
@@ -76,7 +74,7 @@ It also amends IAS 7 [Req: IAS 7.18(b), 33A, 34A].
 | **FY2028 (first IFRS 18 year)** | 1 Jul 2027 – 30 Jun 2028 | First annual period beginning on or after 1 Jan 2027 |
 | Q1 FY2028 | quarter to 30 Sep 2027 | First IAS 34 report under IFRS 18 |
 
-FY2027 is already under way, so Saher must be able to produce FY2027 figures on an IFRS 18 basis. The FY2026 figures in this paper show the size of the effect; they are not the comparative year.
+FY2027 is already under way and must be capable of IFRS 18 restatement. The FY2026 figures in this paper show the size of the effect; they are not the comparative year.
 
 **Transition requirements [Req].**
 - **Retrospective application.** IFRS 18 is applied retrospectively under IAS 8, with relief from the quantitative information in IAS 8.28(f) [IFRS 18.C2].
@@ -144,9 +142,9 @@ FY2027 is already under way, so Saher must be able to produce FY2027 figures on 
 
 The fact that a charge is statutory or linked to profit does not make it income tax under IFRS 18.
 - **The income taxes category is narrow.** It contains only the tax expense or income included in profit or loss *applying IAS 12* [Req: IFRS 18.67]. Anything else is operating by default [Req: IFRS 18.52].
-- **IAS 12's scope.** IAS 12 covers taxes "based on taxable profits" [Req: IAS 12.2]. IFRS Interpretations Committee agenda decisions published with IAS 12 explain two points (IFRS Foundation, 2026c):
-  - "taxable profit" means a net amount, not a gross amount;
-  - whether a charge is an income tax depends on its basis of calculation under the relevant law.
+- **IAS 12's scope.** IAS 12 covers taxes "based on taxable profits" [Req: IAS 12.2]. Two IFRS Interpretations Committee items reproduced with IAS 12 add:
+  - "taxable profit" means a net amount, not a gross amount [IAS 12, note E1: IFRIC Update, March 2006];
+  - whether a charge is an income tax depends on its basis of calculation under the relevant tax rules [IAS 12, note E3: IFRIC Update, July 2012, agenda decision].
 - **ICAP's guidance.** ICAP's Accounting Standards Board describes WWF and WPPF as "levies applicable" under their own statutes. It states that its IAS 12 guidance does not change how those levies are calculated (ICAP ASB, 2024, p. 9, para E2). The guidance does not classify WWF as an IAS 12 income tax, but it does not expressly rule on the point either.
 - **WPPF** is a share of profits payable to workers. It is an employee cost by nature, not a tax on the company [Analysis; statute not reviewed].
 - **Saher's current treatment.** Saher already presents both charges within operating profit, separately from "Taxation", so keeping them in operating is consistent [Analysis].
@@ -158,7 +156,7 @@ The fact that a charge is statutory or linked to profit does not make it income 
 
 If Saher's WWF were found to be computed on taxable profits and accounted for under IAS 12, it would move to income taxes. Operating profit and IFRS 18-based EBITDA would then rise by the WWF amount, which the assignment does not give.
 
-**Watch item.** On 10 December 2026 the IASB proposed amending IFRS 18 so that tax charges that are a "direct substitute for an income tax" are classified in the income taxes category. Comments are due by 9 April 2027 (IASB, 2026). WWF appears to be charged *in addition to* income tax, not instead of it, so the proposal looks unlikely to capture it [Analysis]. The final amendment should be monitored.
+**Watch item.** In December 2026 the IASB published an Exposure Draft. It proposes that tax charges imposed by a government "as a direct substitute for income taxes" be classified in the income taxes category. Comments close on 9 April 2027 (IASB, 2026a; 2026b). WWF appears to be charged *in addition to* income tax, not instead of it, so the proposal looks unlikely to capture it [Analysis]. The outcome should be monitored.
 
 ## 6. Restated Statement of Profit or Loss – Illustrative Analysis
 
@@ -261,8 +259,7 @@ Changes to an MPM require an explanation and, unless impracticable, restated com
 
 **Adjusted profit after tax: not quantified.** Saher defines this measure as profit for the year excluding the gain on disposal of vehicles, net of tax (ICAP, 2026, p. 6). Calculating it requires the tax effect of the Rs 30m gain.
 - IFRS 18 requires that tax effect to be determined at the applicable statutory rate, by a reasonable pro rata allocation, or by another more appropriate method, and the method to be disclosed [Req: IFRS 18.123(d)–(e), B141].
-- The assignment gives neither the tax treatment of the gain nor a rate. Using Saher's overall tax-to-profit ratio would itself be an untested assumption.
-- **This paper therefore does not present an adjusted profit after tax figure.** The non-controlling-interest effect is also unknown.
+- The assignment gives neither the gain's tax treatment nor a rate, and using Saher's overall tax-to-profit ratio would be an untested assumption. **This paper therefore does not present an adjusted profit after tax figure.** Any non-controlling-interest effect is also unknown.
 
 **Adjusted performance before tax [Analysis].**
 - The adjustment is Rs 30m before tax.
@@ -286,7 +283,7 @@ The required reconciliation would take this form:
 - depreciation (280), amortisation (20), employee benefits (1,150) and inventory write-downs (45), together with any impairment losses;
 - the amount of each included in cost of sales, distribution costs and administrative expenses.
 
-The assignment says only where some items sit: inventory write-downs in cost of sales, vehicle depreciation in distribution, software amortisation in administration. **It does not split depreciation or employee benefits by function**, so Saher's systems must capture that split [Rec].
+The assignment shows where some items sit (write-downs in cost of sales, vehicle depreciation in distribution, software amortisation in administration). **It does not split depreciation or employee benefits by function**, so Saher's systems must capture that split [Rec].
 
 Saher must also describe the nature of expenses in each function line [IFRS 18.82(b)].
 
@@ -312,18 +309,18 @@ Saher must also describe the nature of expenses in each function line [IFRS 18.8
 
 ## 10. Recommendations and Action Plan for the CFO
 
-Owners are suggested roles; Saher's actual organisation chart is not given in the assignment.
+Priority 1 items are time-critical: they affect FY2027, the comparative year already under way. Owners are suggested roles, because Saher's organisation chart is not given in the assignment.
 
-| # | Action [Rec] | Suggested owner | Why | Timing |
-|---|---|---|---|---|
-| 1 | File S.R.O. 2444(I)/2025 as the legal basis for the change. Confirm with legal advisers whether the presentation requirements in the Companies Act 2017 schedules interact with IFRS 18 | Company Secretary / Legal | Legal basis; local schedules not yet reviewed | Immediately |
-| 2 | Review the term-loan agreement: is the accounting basis frozen or rolling, and how are EBITDA and finance costs defined? Brief the lender early | Treasurer | Headroom could fall from Rs 505m to Rs 325m | Q3 FY2027 |
-| 3 | Approve the line-item categorisation (Section 5), including the main business activity assessment and the T-bill classification. Obtain the WWF statute and a tax-adviser view to confirm the WWF treatment | Financial Controller; Head of Tax | Basis for every restatement; WWF conclusion is provisional | Q3 FY2027 |
-| 4 | Configure the chart of accounts to capture categories and to split depreciation and employee benefits by function | Financial Controller; ERP team | IFRS 18.83 note; FY2027 comparatives | By 30 Jun 2027 |
-| 5 | Decide the future of EBITDA and Adjusted PAT: realign EBITDA to IFRS 18.118(b), or keep it and accept MPM disclosure. Choose the B141 tax-effect method so that Adjusted PAT can be quantified | CFO; Investor Relations | Avoid unaudited, inconsistent measures | Before Q1 FY2028 |
-| 6 | Prepare the Q1 FY2028 (30 Sep 2027) interim template with IFRS 18 headings and the C5 reconciliations | Financial Reporting Manager | IFRS 18.C4–C5 | By Aug 2027 |
-| 7 | Restate FY2027 and prepare the C3 reconciliation; rebuild the cash flow statement under the amended IAS 7 | Financial Reporting Manager | IFRS 18.C2–C3; IAS 7.34A | Jul–Sep 2027 |
-| 8 | Agree the approach with the external auditors and the audit committee; update investor messaging so that the lower operating profit is explained as a presentation change. Monitor the IASB's tax-charges proposal | CFO; Audit Committee | Avoid market misreading; possible amendment to IFRS 18.67 | Before first IFRS 18 release |
+| # | Priority | Action [Rec] | Suggested owner | Why | Timing |
+|---|---|---|---|---|---|
+| 1 | **1** | Review the term-loan agreement: is the accounting basis frozen or rolling, and how are EBITDA and finance costs defined? Brief the lender early | Treasurer | Headroom could fall from Rs 505m to Rs 325m | Q3 FY2027 |
+| 2 | **1** | Approve the line-item categorisation (Section 5). Obtain the WWF statute and a tax adviser's view to confirm the WWF treatment | Financial Controller; Head of Tax | Basis for every restatement; WWF conclusion is provisional | Q3 FY2027 |
+| 3 | **1** | Configure the chart of accounts to capture categories and to split depreciation and employee benefits by function | Financial Controller; ERP team | IFRS 18.83 note; FY2027 comparatives | By 30 Jun 2027 |
+| 4 | 2 | Decide the future of EBITDA and Adjusted PAT: realign EBITDA to IFRS 18.118(b), or keep it and accept MPM disclosure. Choose a B141 tax-effect method | CFO; Investor Relations | Avoid unaudited, inconsistent measures | Before Q1 FY2028 |
+| 5 | 2 | Prepare the Q1 FY2028 interim template with IFRS 18 headings and the C5 reconciliations | Financial Reporting Manager | IFRS 18.C4–C5 | By Aug 2027 |
+| 6 | 2 | Restate FY2027, prepare the C3 reconciliation and rebuild the cash flow statement | Financial Reporting Manager | IFRS 18.C2–C3; IAS 7.34A | Jul–Sep 2027 |
+| 7 | 3 | File S.R.O. 2444(I)/2025. Ask legal advisers whether the Companies Act 2017 schedules interact with IFRS 18 | Company Secretary | Legal basis; local schedules not reviewed | Q3 FY2027 |
+| 8 | 3 | Agree the approach with the auditors and the audit committee; explain the lower operating profit to investors as a presentation change; monitor the IASB's tax-charges proposal | CFO; Audit Committee | Avoid market misreading | Before first IFRS 18 release |
 
 ## 11. Conclusion
 
@@ -340,22 +337,24 @@ The commercial risk lies in the covenant, whose wording decides whether cover is
 
 - IFRS Foundation (2026a) *IFRS 18 Presentation and Disclosure in Financial Statements*, 2026 issued edition (HTML). Paragraphs cited: 1, 41–43, 47, 49, 52–56, 59–61, 67, 69–72, 75, 78, 82–83, 117–125, B33, B42, B45–B47, B54, B65, B116–B117, B119, B141, C1–C8. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html (accessed 16 December 2026).
 - IFRS Foundation (2026b) *IAS 7 Statement of Cash Flows*, 2026 issued edition, as amended by IFRS 18 (HTML). Paragraphs cited: 18(b), 20, 33A, 34A. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html (accessed 16 December 2026).
-- IFRS Foundation (2026c) *IAS 12 Income Taxes*, 2026 issued edition (HTML), paragraph 2, together with the IFRS Interpretations Committee agenda decisions reproduced with it. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias12.html (accessed 16 December 2026).
+- IFRS Foundation (2026c) *IAS 12 Income Taxes*, 2026 issued edition (HTML): paragraph 2; editorial notes E1 (IFRIC Update, March 2006) and E3 (IFRIC Update, July 2012, agenda decision). https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias12.html (accessed 16 December 2026).
 - IASB (2024) "New IFRS Accounting Standard will aid investor analysis of companies' financial performance", press release, 9 April 2024. https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/ (accessed 16 December 2026).
-- IASB (2026) "IASB proposes amendments to IFRS 18 on the presentation of tax charges that substitute for income taxes", news release, 10 December 2026; Exposure Draft *Presentation of Tax Charges that Substitute for Income Taxes*. https://www.ifrs.org/content/ifrs/home/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges.html (news page read 16 December 2026; ED text not read).
+- IASB (2026a) "IASB proposes amendments to IFRS 18 on the presentation of tax charges that substitute for income taxes", news release, 10 December 2026. https://www.ifrs.org/content/ifrs/home/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges.html (accessed 16 December 2026).
+- IASB (2026b) Project page, *Presentation of Tax Charges that Substitute for Income Taxes* (Exposure Draft published December 2026; comments close 9 April 2027). https://www.ifrs.org/content/ifrs/home/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18.html (accessed 16 December 2026; ED text itself not read).
+- ICAP (2025) *Annual Report 2025: Reports of the Boards*, Accounting Standards Board report, pp. 162–163. https://icap.org.pk/view/?add=per%2Ficap%2Fannualreports%2F&file=Reports-of-the-Boards-2025.pdf (accessed 16 December 2026).
 - ICAP Accounting Standards Board (2024) *IAS 12 Application Guidance on Accounting for Minimum Taxes and Final Taxes*, May 2024, p. 9, para E2. http://www.icap.net.pk/wp-content/uploads/2024/05/IAS-12-Application-Guidance-on-Accounting-for-Minimum-Taxes-and-Final-Taxes.pdf (accessed 16 December 2026).
 - Securities and Exchange Commission of Pakistan (2025) *Notification S.R.O. 2444(I)/2025*, Islamabad, 12 December 2025, 1 page (register title: "SRO 2444 of 2025 – Adoption of IFRS 18 and IFRS 19", uploaded 18/12/2025). https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ (PDF downloaded and read 16 December 2026).
-- ICAP (2026) *Agentic AI for Business – Graded Assignment 1: IFRS 18 Transition*, Version 1.3, November 2026, pp. 5–7. Source of Saher's facts and figures, and of the summaries of ICAP *Reports of the Boards 2025* (pp. 162–163) and KPMG Pakistan's *Accounting newsletter Q4 2025*.
+- ICAP (2026) *Agentic AI for Business – Graded Assignment 1: IFRS 18 Transition*, Version 1.3, November 2026, pp. 5–7. Source of Saher's facts and figures, and of the summary of KPMG Pakistan's *Accounting newsletter Q4 2025*.
 
 ## 13. Could Not Verify List
 
 | # | Item | Status | What is needed |
 |---|---|---|---|
-| 1 | ICAP *Reports of the Boards 2025*, pp. 162–163 | Not located on icap.org.pk; relied on the assignment's summary | ICAP publication link |
-| 2 | KPMG Pakistan *Accounting newsletter Q4 2025* | Not located; relied on the assignment's summary | KPMG Pakistan link |
+| 1 | — | *Resolved in Draft 3:* ICAP *Reports of the Boards 2025*, pp. 162–163, opened and cited directly | — |
+| 2 | KPMG Pakistan *Accounting newsletter Q4 2025* | Not located. No longer relied on, because the S.R.O. itself is cited | — |
 | 3 | Current WWF statute (rate, base, federal vs Sindh law) and any definitive ICAP or SECP view on whether WWF is within IAS 12 | Statute text not read (only an unofficial copy found, which could not be opened). Court rulings on the nature of WWF are reported in secondary sources only and are not relied on | Official statute text; tax adviser's opinion |
 | 4 | Split of the Rs 70m between WPPF and WWF | Not in the assignment | Saher's ledger |
-| 5 | Text of the IASB Exposure Draft (reference number not confirmed), including its proposed effective date and examples | News page read; ED PDF could not be extracted | ED PDF |
+| 5 | Text of the IASB Exposure Draft (reference number not confirmed), including its proposed effective date and examples | News and project pages read; neither states an effective date or gives examples; ED PDF could not be extracted | ED PDF |
 | 6 | Loan agreement definitions (EBITDA, finance costs, frozen or rolling GAAP) | Not in the assignment | Saher's loan agreement |
 | 7 | Tax treatment and tax effect of the Rs 30m disposal gain, and any NCI | Not in the assignment | Tax computation; group structure |
 | 8 | Split of depreciation (280) and employee benefits (1,150) by function; any IAS 36 impairments | Not in the assignment | Saher's ledger |
