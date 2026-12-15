@@ -2,7 +2,7 @@
 
 **For:** The finance team of Saher Distributors Limited (Financial Controller, Financial Reporting Manager, accountants, Head of Tax, Treasurer, ERP team)
 **Approved by:** Chief Financial Officer (pending)
-**Status:** Draft 1 for review (Round 1), 16 December 2026
+**Status:** Draft 2 for review (Round 2), 16 December 2026
 **Reference document:** *From IAS 1 to IFRS 18: What It Means for Saher Distributors Limited* (`paper/ifrs18-paper.md`, final version). This Manual uses the paper's figures, terms and conclusions. Where the paper explains *why*, this Manual explains *how*.
 **Word count:** The 3,000–4,500-word length applies to the written content of Sections 1–11. It excludes tables, the References and the Could Not Verify list.
 **Figures:** Rs million. Saher is a fictional company; all figures come from the ICAP assignment brief (ICAP, 2026, pp. 6–7) as applied in the paper.
@@ -117,6 +117,18 @@ When a new account is opened, or an unusual transaction arises, the Financial Co
 5. **Is it from a liability that involves only raising finance, or interest on another liability such as a lease?** If yes: financing [Req: IFRS 18.59–61, B54(c)].
 6. **Is it a foreign exchange difference?** Classify it in the same category as the item that gave rise to it [Req: IFRS 18.B65].
 7. **Otherwise:** operating, including volatile or unusual items [Req: IFRS 18.52, B42].
+
+### 4.3 What the ERP must capture
+
+To produce the statement, the C3 reconciliation and the expenses-by-nature note without manual analysis, each profit-or-loss posting needs three tags from FY2027 onwards [Rec]:
+
+| Tag | Values | Used for |
+|---|---|---|
+| IFRS 18 category | Operating; investing; financing; income taxes; discontinued operations | Statement of profit or loss; C3 and C5 reconciliations |
+| Function | Cost of sales; distribution; administration; other operating line | Face of the statement (by function) |
+| Nature | Depreciation; amortisation; employee benefits (including WPPF); impairment; inventory write-downs; other | IFRS 18.83 note |
+
+Cash postings need a separate cash-flow tag (operating, investing or financing) that follows IAS 7.34A for interest and dividends (Section 7). The ERP team tests the tags by running the FY2026 worked example through the system and agreeing the output with Section 5 [Rec].
 
 ## 5. Worked Steps: Restating the Comparative Year (FY2027)
 
@@ -274,10 +286,16 @@ The tax treatment of the gain and any non-controlling interest are not in the as
 
 ### 6.4 Grouping and labels
 
-Items are grouped on shared characteristics and disaggregated whenever the resulting information is material, and labels must faithfully represent the items they describe [Req: IFRS 18.41–43]. In practice [Rec]:
-- review every line and note caption against this test each year;
-- avoid uninformative captions such as "Other income" and "Other expenses" (Section 5, Step 5);
-- record the materiality judgement for each separate line in the reporting file.
+**The requirement [Req].**
+- Items are classified and aggregated on shared characteristics, and disaggregated whenever the resulting information is material [IFRS 18.41–42]. The Financial Reporting Manager applies the same test to note captions as to lines on the face of the statements [Rec].
+- Labels and descriptions must faithfully represent the characteristics of each item [IFRS 18.43].
+- An item may be labelled "other" only if no more informative label can be found [IFRS 18.B25]. If none can be found, IFRS 18.B26 sets further requirements.
+
+**Steps [Rec].**
+1. **List every caption** on the face of the statements and in the notes that combines items, including "Other income", "Other expenses", "Other receivables" and "Other payables".
+2. **Test each one.** Do its components share characteristics (nature, function, measurement basis, category)? If not, split it. In the worked example, "Other income" combined operating and investing items, so it cannot remain one line (Section 5, Step 3).
+3. **Find a descriptive label** for each new line, such as "Scrap sales" or "Profit on bank deposits and T-bills". Use "other" only for a residual of immaterial items that cannot be described more precisely, and apply B26 in that case.
+4. **Document the judgement.** Record, for each separately presented or combined item, why it is or is not material. The Financial Controller approves the record each year.
 
 ## 7. Cash Flow Statement Changes (IAS 7)
 
@@ -301,7 +319,7 @@ Items are grouped on shared characteristics and disaggregated whenever the resul
 2. **Remove items that are now outside operating.** Because the reconciliation starts from operating profit, investment income, the share of the associate's profit and finance costs no longer appear as adjustments within it. Check that none is double-counted.
 3. **Move the interest and dividend cash flows.** Present interest paid (395) in financing activities, and interest received (135) and dividends received (40) in investing activities.
 4. **Check that the total is unchanged.** Operating cash flow rises by 220, investing by 175 (135 + 40) and financing falls by 395; the net change in cash is nil (+220 + 175 − 395 = 0) [Analysis].
-5. **Restate FY2027.** Apply the same changes to the FY2027 comparative cash flow statement, because the amendments are applied retrospectively with IFRS 18 [Req: IFRS 18.C2; Assumption: the IAS 7 amendments follow the IFRS 18 transition].
+5. **Restate FY2027.** Apply the same changes to the FY2027 comparative cash flow statement. The IAS 7 amendments apply when IFRS 18 is applied [Req: IAS 7.64], and IFRS 18 is applied retrospectively [Req: IFRS 18.C2].
 6. **Update the cash-flow mapping** in the ERP so that FY2028 cash flows are captured in the new categories from 1 July 2027.
 
 ## 8. Changes in the Quarterly (IAS 34) Reports
@@ -309,8 +327,8 @@ Items are grouped on shared characteristics and disaggregated whenever the resul
 **The requirements [Req].**
 - An interim financial report includes, at a minimum, condensed statements of financial performance, financial position, changes in equity and cash flows, and selected explanatory notes [IAS 34.8].
 - Condensed statements must include, at a minimum, each of the headings and subtotals included in the most recent annual financial statements [IAS 34.10].
-- In the first year of applying IFRS 18, the condensed interim statements must present each heading and subtotal Saher expects to use in its first IFRS 18 annual financial statements, despite IAS 34.10 [IFRS 18.C4].
-- They must also include line-by-line reconciliations for the comparative period and the cumulative comparative period [IFRS 18.C5].
+- In the first year of applying IFRS 18, the condensed interim statements must present each heading Saher expects to use in its first IFRS 18 annual financial statements, and the subtotals required by IFRS 18.69–74, despite IAS 34.10 [IFRS 18.C4; IAS 34.61].
+- For each line item in the statement of profit or loss, they must also reconcile the restated amounts for the comparative period and the cumulative comparative period to the amounts previously presented under IAS 1 [IFRS 18.C5]. Reconciliations for the current period are permitted but not required [IFRS 18.C6].
 - Interim reports must include the MPM disclosures required by IFRS 18.121–125 [IAS 34.16A(m)].
 - Statements of financial performance are presented with comparatives for the comparable interim periods [IAS 34.20(b)].
 
@@ -348,12 +366,34 @@ Quarterly figures are not given in the assignment, so no quarterly amounts are i
    - Basis B: breach if finance costs exceed 491.25 (1,965 ÷ 4), or if EBITDA falls by more than 16.5% (325 ÷ 1,965);
    - Basis A: breach if finance costs exceed 536.25 (2,145 ÷ 4).
 3. **Check the definition of finance costs.** If the agreement excluded lease interest (60), the denominator would be 350 (paper, Section 7).
-4. **Report to the CFO** each quarter: both bases, the cover, the headroom and any change in the loan wording.
-5. **Keep EBITDA and Adjusted profit after tax consistent** with the MPM note (Section 6.3). Any change to their definitions must go through the MPM register.
+4. **Prepare a quarterly covenant pack** for the CFO containing:
+   - EBITDA on both bases, with the reconciliation from each operating-profit figure;
+   - finance costs, with and without lease interest;
+   - cover and headroom on both bases, against the thresholds in step 2;
+   - any change in the loan wording or in Saher's MPM definitions.
+5. **Escalate early.** If cover on either basis comes within the thresholds in step 2, the Treasurer informs the CFO before the quarterly report is approved, so that the lender can be briefed [Rec].
+6. **Keep EBITDA and Adjusted profit after tax consistent** with the MPM note (Section 6.3). Any change to their definitions must go through the MPM register.
 
 ## 10. Practical Checklist
 
-Tick each item when complete and file the evidence. References are to sections of this Manual.
+### 10.1 Review and sign-off
+
+Every IFRS 18 working paper is prepared by one person and reviewed by another before it is used [Rec]. The evidence listed below is filed for the auditors.
+
+| Working paper | Preparer | Reviewer | Evidence to file |
+|---|---|---|---|
+| Line-item mapping (§4.1) | Financial Controller | CFO | Approved mapping with GL codes; decisions on new items (§4.2) |
+| Restated statement (§5) | Financial Reporting Manager | Financial Controller | Ledger extract; arithmetic checks (§5, Step 7) |
+| C3 and C5 reconciliations (§6.1, §8) | Financial Reporting Manager | Financial Controller | Reconciliation agreed to published IAS 1 amounts |
+| Expenses-by-nature note (§6.2) | Financial Reporting Manager | Financial Controller | Ledger analysis by function and nature; payroll confirmation on WPPF |
+| MPM note (§6.3) | Financial Reporting Manager | CFO; Investor Relations | MPM register; tax-effect calculation by the Head of Tax |
+| Cash flow statement (§7) | Financial Reporting Manager | Financial Controller | Cash-flow mapping; check that the net change in cash is unchanged |
+| Covenant pack (§9) | Treasurer | CFO | Loan clause extract; calculations on both bases |
+| Labels and aggregation (§6.4) | Financial Reporting Manager | Financial Controller | Materiality record |
+
+### 10.2 Checklist
+
+Tick each item when complete and file the evidence listed in Section 10.1. References are to sections of this Manual.
 
 | # | Task | Owner | Ref. | Done |
 |---|---|---|---|---|
@@ -405,8 +445,13 @@ Meanings are given in plain language for this Manual. The cited paragraph is the
 | Profit before financing and income taxes | Required subtotal after the investing category (1,920 for FY2026) | IFRS 18.69(b) |
 | By function / by nature | Presenting operating expenses by purpose (cost of sales, distribution, administration) or by type (depreciation, staff costs) | IFRS 18.78 |
 | Expenses-by-nature note | The single note a by-function presenter gives for depreciation, amortisation, employee benefits, impairments and inventory write-downs | IFRS 18.83 |
-| Aggregation / disaggregation | Grouping items with shared characteristics; splitting them when the information is material | IFRS 18.41–42 |
-| MPM | Management-defined performance measure: a subtotal of income and expenses used in public communications to show management's view of performance | IFRS 18.117 |
+| Aggregation | Adding together items that share characteristics and are included in the same classification | IFRS 18, Appendix A; 41 |
+| Disaggregation | Separating an item into component parts with characteristics that are not shared; required when the information is material | IFRS 18, Appendix A; 42 |
+| Classification | Sorting assets, liabilities, equity, income, expenses and cash flows on shared characteristics | IFRS 18, Appendix A |
+| Primary financial statements | The statement(s) of financial performance, financial position, changes in equity and cash flows | IFRS 18, Appendix A |
+| Notes | Information in the financial statements given in addition to the primary financial statements | IFRS 18, Appendix A |
+| "Other" label | Allowed only if no more informative label can be found | IFRS 18.B25–B26 |
+| MPM | Management-defined performance measure: a subtotal of income and expenses used in public communications outside the financial statements to communicate management's view of an aspect of financial performance, and not listed in IFRS 18.118 | IFRS 18, Appendix A; 117 |
 | C3 reconciliation | Line-by-line reconciliation of the comparative year from IAS 1 to IFRS 18 | IFRS 18.C3 |
 | C5 reconciliation | The equivalent reconciliation in the first-year interim reports | IFRS 18.C5 |
 | IAS 34 | *Interim Financial Reporting*; the standard for Saher's quarterly reports | IAS 34.8 |
@@ -422,10 +467,10 @@ Meanings are given in plain language for this Manual. The cited paragraph is the
 - Government of Sindh (2015, as amended) *Sindh Workers Welfare Fund Act, 2014* (Sindh Act No. XXXIII of 2015), sections 2(l) and 5. Sindh Revenue Board copy: https://www.srb.gos.pk/srb/wp-content/uploads/2020/07/ARM-7.pdf (accessed 16 December 2026).
 - Government of Sindh (2016, as amended) *Sindh Companies Profits (Workers' Participation) Act, 2015* (Sindh Act No. XVIII of 2016), section 3. Sindh Revenue Board copy: https://www.srb.gos.pk/srb/wp-content/uploads/2020/07/ARM-11.pdf (accessed 16 December 2026).
 - ICAP (2026) *Agentic AI for Business – Graded Assignment 1: IFRS 18 Transition*, Version 1.3, November 2026, pp. 5–8. Source of Saher's facts and figures, and of this Manual's required contents.
-- IFRS Foundation (2026a) *IFRS 18 Presentation and Disclosure in Financial Statements*, 2026 issued edition (HTML). Paragraphs cited: 41–43, 47, 49, 52–56, 59–61, 67, 69–72, 75, 78, 82–83, 117–125, B33, B42, B45–B47, B54, B65, B116–B117, B119, B141, C1–C5, C7–C8. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html (accessed 16 December 2026).
-- IFRS Foundation (2026b) *IAS 7 Statement of Cash Flows*, 2026 issued edition, as amended by IFRS 18 (HTML). Paragraphs cited: 18(b), 20, 33A, 34A. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html (accessed 16 December 2026).
+- IFRS Foundation (2026a) *IFRS 18 Presentation and Disclosure in Financial Statements*, 2026 issued edition (HTML). Paragraphs cited: 41–43, 47, 49, 52–56, 59–61, 67, 69–72, 75, 78, 82–83, 117–125, B33, B42, B45–B47, B54, B65, B25–B26, B116–B117, B119, B141, C1–C8, Appendix A. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html (accessed 16 December 2026).
+- IFRS Foundation (2026b) *IAS 7 Statement of Cash Flows*, 2026 issued edition, as amended by IFRS 18 (HTML). Paragraphs cited: 18(b), 20, 33A, 34A, 64. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html (accessed 16 December 2026).
 - IFRS Foundation (2026c) *IAS 19 Employee Benefits*, 2026 issued edition (HTML), paragraph 4(b). https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html (accessed 16 December 2026).
-- IFRS Foundation (2026d) *IAS 34 Interim Financial Reporting*, 2026 issued edition, as amended by IFRS 18 (HTML). Paragraphs cited: 8, 10, 16A(m), 20(b). https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html (accessed 16 December 2026).
+- IFRS Foundation (2026d) *IAS 34 Interim Financial Reporting*, 2026 issued edition, as amended by IFRS 18 (HTML). Paragraphs cited: 8, 10, 16A(m), 20(b), 61. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html (accessed 16 December 2026).
 - IFRS 18 transition paper (2026) *From IAS 1 to IFRS 18: What It Means for Saher Distributors Limited*, research paper prepared for the CFO of Saher Distributors Limited (fictional), final version, 16 December 2026. Repository file `paper/ifrs18-paper.md` (cited as "paper, Section n").
 - Securities and Exchange Commission of Pakistan (2025) *Notification S.R.O. 2444(I)/2025*, Islamabad, 12 December 2025, 1 page. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ (PDF downloaded and read 16 December 2026).
 
@@ -441,7 +486,6 @@ Meanings are given in plain language for this Manual. The cited paragraph is the
 | 6 | Loan agreement definitions (EBITDA, finance costs, frozen or rolling GAAP) | Not in the assignment | Loan agreement |
 | 7 | Whether investor briefings are written or oral [IFRS 18.B119] | Not in the assignment | Investor-relations materials |
 | 8 | Tax treatment of the Rs 30m gain and of the EBITDA reconciling items; any NCI | Not in the assignment | Tax computation; group structure |
-| 9 | IAS 34 transition and effective-date paragraphs added by IFRS 18 | IAS 34.8, 10, 16A(m) and 20(b) read verbatim; the effective-date section was not read in full | Full IAS 34 text, paragraphs 46 onward |
-| 10 | IFRS 18 Appendix A defined terms | Not read verbatim; the glossary gives working meanings with the rule paragraphs instead of quoting definitions | Full IFRS 18 Appendix A |
-| 11 | Whether the IAS 7 amendments follow the IFRS 18 transition for the FY2027 comparative | Assumed (Section 7, Step 5); IAS 7 effective-date paragraph not read | IAS 7 effective-date paragraphs |
-| 12 | Companies Act 2017 schedule requirements that may interact with IFRS 18 | Not researched (paper, Could Not Verify item 10) | Legal advice |
+| 9 | Companies Act 2017 schedule requirements that may interact with IFRS 18 | Not researched (paper, Could Not Verify item 10) | Legal advice |
+
+*Resolved in Draft 2:* IAS 7.64, IAS 34.61, IFRS 18 Appendix A, C3–C6 and B25–B26 were read word for word on 16 December 2026 and are now cited directly.

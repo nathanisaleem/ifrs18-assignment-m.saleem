@@ -4,13 +4,13 @@ This file records how the Manual was graded and improved. The brief is in `brief
 
 ## 1. Grade history (each area scored out of 10)
 
-| Graded area | Round 1 |
-|---|---:|
-| Technical accuracy | 9.0 |
-| Consistency with the paper | 9.4 |
-| Practical usability for the finance team | 9.0 |
-| Research quality and citations | 9.0 |
-| Completeness and clarity | 9.0 |
+| Graded area | Round 1 | Round 2 |
+|---|---:|---:|
+| Technical accuracy | 9.0 | 9.5 |
+| Consistency with the paper | 9.4 | 9.5 |
+| Practical usability for the finance team | 9.0 | 9.5 |
+| Research quality and citations | 9.0 | 9.6 |
+| Completeness and clarity | 9.0 | 9.5 |
 
 ## 2. Pass-or-fail checks (Draft 1)
 
@@ -46,3 +46,39 @@ This file records how the Manual was graded and improved. The brief is in `brief
 3. Add a short ERP data-capture specification (fields per posting: category, function, nature).
 4. Strengthen §6.4 (aggregation in the notes, not only on the face) and §9 (quarterly covenant pack).
 5. Bring the length to about 3,500 words so the Manual is safely inside the range.
+
+## 5. Round 2: changes made
+
+| Round 1 weakness | What was done |
+|---|---|
+| IAS 7 and IAS 34 transition assumed | IAS 7.64 and IAS 34.61 read word for word. §7 Step 5 now cites IAS 7.64 instead of an assumption; §8 cites IAS 34.61 |
+| IFRS 18 definitions and C-paragraphs not read verbatim | Full IFRS 18 text read in six parts. Appendix A definitions now used in the glossary; C4 now names the subtotals in IFRS 18.69–74; C5 wording made exact (comparative and cumulative comparative periods); C6 added |
+| No review and sign-off controls | New §10.1: preparer, reviewer and evidence for each working paper |
+| No ERP data-capture specification | New §4.3: category, function and nature tags per posting, plus a cash-flow tag, tested on the FY2026 example |
+| §6.4 and §9 thin | §6.4 now has the B25–B26 "other" rule and four steps; §9 has a quarterly covenant pack and an escalation step |
+| Length at the bottom of the range | 3,372 words of written content (§1–11, excluding tables of 2,386) |
+
+## 6. Pass-or-fail checks (Draft 2)
+
+All ten checks pass. Changes from Draft 1:
+- **Check 2.** All numbers were re-compared with the paper; the only ones not in it are paragraph or section references.
+- **Check 7.** Every paragraph cited is now from text read word for word: those verified for the paper, plus IAS 7.64, IAS 34.8, 10, 16A(m), 20(b) and 61, and IFRS 18 Appendix A, B25–B26 and C3–C6.
+- **Check 10.** Within range: 3,372 words.
+- **Arithmetic** re-run: 1,665; 1,920; 1,510; 1,060; C3 total 1,060; EBITDA reconciliation 2,145; cash flows net 0; thresholds 491.25 and 536.25; 16.5%.
+
+## 7. Evidence for each grade (Round 2)
+
+**Technical accuracy – 9.5.** All transition rules are now cited from verified text, including the point that IFRS 18.C4 overrides IAS 34.10 in the first year (IAS 34.61). Remaining judgement: which subtotal is "most directly comparable" for the EBITDA reconciliation (§6.3), flagged as an assumption for the CFO.
+
+**Consistency with the paper – 9.5.** No figure, term or category differs from the paper. The Manual is more precise than the paper on C5 (it names the cumulative comparative period), but does not contradict it.
+
+**Practical usability – 9.5.** Steps, owners, timing, templates, an ERP tag specification, sign-off controls with evidence, a covenant pack and a 24-item checklist. A team member could run the transition from the Manual, except for the facts only Saher's records can supply (listed in §13).
+
+**Research quality and citations – 9.6.** Primary sources only, all read word for word, with paragraph references; the Could Not Verify list now holds only Saher-specific facts and the Companies Act schedules.
+
+**Completeness and clarity – 9.5.** All seven required elements, each with steps; 3,372 words, safely within the range.
+
+## 8. Remaining gaps
+
+- The EBITDA reconciliation's starting subtotal needs a CFO decision (§6.3). This is a judgement, not a missing source.
+- Saher-specific facts (FY2027 figures, function splits, GL codes, deadlines, loan wording) can only come from Saher's records; they are left blank, not estimated.
