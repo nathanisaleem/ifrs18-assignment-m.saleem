@@ -2,7 +2,7 @@
 
 **For:** The finance team of Saher Distributors Limited (Financial Controller, Financial Reporting Manager, accountants, Head of Tax, Treasurer, ERP team)
 **Approved by:** Chief Financial Officer (pending)
-**Status:** Draft 2 for review (Round 2), 16 December 2026
+**Status:** Draft 3 for review (Round 3, after independent review), 16 December 2026
 **Reference document:** *From IAS 1 to IFRS 18: What It Means for Saher Distributors Limited* (`paper/ifrs18-paper.md`, final version). This Manual uses the paper's figures, terms and conclusions. Where the paper explains *why*, this Manual explains *how*.
 **Word count:** The 3,000–4,500-word length applies to the written content of Sections 1–11. It excludes tables, the References and the Could Not Verify list.
 **Figures:** Rs million. Saher is a fictional company; all figures come from the ICAP assignment brief (ICAP, 2026, pp. 6–7) as applied in the paper.
@@ -63,7 +63,7 @@ These values come from the paper and must be used unchanged in all working paper
 
 **Why the timetable starts now.** IFRS 18 is applied retrospectively, so FY2027 must be restated [Req: IFRS 18.C2]. FY2027 began on 1 July 2026, so every transaction already posted in FY2027 will need an IFRS 18 category [Analysis]. The first quarterly report under IFRS 18 covers the quarter to 30 September 2027 [Req: IFRS 18.C4; Analysis].
 
-The timings below are those set in the paper's action plan (paper, Section 10). Saher's own publication deadlines for its quarterly and annual reports are not given in the assignment and must be added by the Financial Reporting Manager [Assumption].
+The timings below are those set in the paper's action plan (paper, Section 10). In Phase 4, the dates are the **ends of the reporting periods**, not publication dates. Saher's publication and filing deadlines are not given in the assignment; the Company Secretary adds them to the timetable [Assumption].
 
 | Phase | When | Task [Rec] | Owner | Manual section | Source |
 |---|---|---|---|---|---|
@@ -74,9 +74,9 @@ The timings below are those set in the paper's action plan (paper, Section 10). 
 | 2. Build | Before Q1 FY2028 | Decide the future of EBITDA and Adjusted profit after tax; choose the tax-effect method | CFO; Investor Relations | 6.3, 9 | IFRS 18.118(b), B141 |
 | 3. Prepare | By Aug 2027 | Prepare the Q1 FY2028 interim template with IFRS 18 headings and the C5 reconciliations | Financial Reporting Manager | 8 | IFRS 18.C4–C5 |
 | 3. Prepare | Jul–Sep 2027 | Restate FY2027; prepare the C3 reconciliation; rebuild the FY2027 cash flow statement | Financial Reporting Manager | 5, 6.1, 7 | IFRS 18.C2–C3; IAS 7.34A |
-| 4. Report | Quarter to 30 Sep 2027 | Publish Q1 FY2028, the first IFRS 18 interim report | Financial Reporting Manager | 8 | IFRS 18.C4–C5 |
-| 4. Report | Quarters to 31 Dec 2027 and 31 Mar 2028 | Publish Q2 and Q3 FY2028 on the same basis | Financial Reporting Manager | 8 | IFRS 18.C4–C5 |
-| 4. Report | Year to 30 Jun 2028 | Publish the FY2028 annual financial statements, with restated FY2027 and the C3 reconciliation | Financial Reporting Manager | 5–7 | IFRS 18.C1–C3 |
+| 4. Report | Period ends 30 Sep 2027; publication date to be completed | Q1 FY2028, the first IFRS 18 interim report | Financial Reporting Manager | 8 | IFRS 18.C4–C5 |
+| 4. Report | Periods end 31 Dec 2027 and 31 Mar 2028; publication dates to be completed | Q2 and Q3 FY2028 on the same basis | Financial Reporting Manager | 8 | IFRS 18.C4–C5 |
+| 4. Report | Year ends 30 Jun 2028; publication date to be completed | FY2028 annual financial statements, with restated FY2027 and the C3 reconciliation | Financial Reporting Manager | 5–7 | IFRS 18.C1–C3 |
 | Throughout | Before the first IFRS 18 release | Agree the approach with the auditors and the audit committee; explain the lower operating profit to investors as a presentation change; monitor the IASB's tax-charges proposal | CFO; Audit Committee | 9 | Paper §10 |
 
 **Early application.** IFRS 18 permits earlier application, with disclosure [Req: IFRS 18.C1]. The S.R.O. does not mention early application, so Saher should not adopt early without first clearing it with SECP and the auditors [Analysis; paper, Section 3].
@@ -106,13 +106,20 @@ The table below is the approved mapping for Saher's current line items (paper, S
 | Share of profit of associate | 30% logistics associate | 75 | Investing | Equity-accounted associate [IFRS 18.55(a)] | To be completed |
 | Taxation | Income tax | (450) | Income taxes | IAS 12 tax expense [IFRS 18.67] | To be completed |
 
+**WPPF and WWF: what is settled and what is not.** The classification in operating follows the paper (Section 5.1), which read the Sindh statutes: WWF is charged on "total income", meaning the higher of accounting profit and declared income, and WPPF is a share of profits paid to a fund for workers. Neither is an IAS 12 income tax [Analysis]. Whether these Sindh Acts apply to Saher is a separate question that remains open [Assumption]:
+- WWF applies to an "industrial establishment"; for a distributor this depends on whether the Sindh Shops and Commercial Establishments Act 2015 applies to it [Sindh WWF Act 2014, s. 2(g)(vi-a)].
+- The reach of the Sindh WPPF Act, including its definition of "company", which refers to a registered office in Sindh [Sindh WPPF Act 2015, s. 2(b)], should be confirmed. The assignment gives Saher's head office (Karachi), not its registered office.
+- Any operations outside Sindh could bring other provincial or federal law into play.
+
+The Head of Tax confirms applicability with tax advisers in Phase 1 (Section 3). If the advice changed the legal basis, the classification would be re-assessed under step 1 of Section 4.2, with CFO approval.
+
 ### 4.2 Procedure for a new or unusual item
 
 When a new account is opened, or an unusual transaction arises, the Financial Controller classifies it by asking these questions in order, and records the answer and the approver in the mapping file [Rec]:
 
 1. **Is it tax expense or income recognised under IAS 12, or a related exchange difference?** If yes: income taxes [Req: IFRS 18.67]. Profit-linked levies are not automatically income tax; refer them to the Head of Tax (paper, Section 5.1).
 2. **Does it arise from a discontinued operation?** If yes: discontinued operations [Req: IFRS 18.47].
-3. **Has Saher's main business activity changed?** For example, if Saher began lending to customers or managing T-bills as a treasury business, the classification of investment income would need to be revisited [Req: IFRS 18.49, B33; Assumption: no change].
+3. **Has Saher's main business activity changed?** For example, if Saher began lending to customers or managing T-bills as a treasury business, the classification of investment income would need to be revisited [Req: IFRS 18.49, B33; Assumption: no change]. The Financial Controller reviews this assessment at least once a year, and whenever Saher starts a significant new activity, records the evidence, and obtains CFO approval [Rec].
 4. **Is it income or expense from an associate or joint venture, cash and cash equivalents, or an asset that generates a return individually and largely independently?** If yes: investing [Req: IFRS 18.53, 55(a), 56].
 5. **Is it from a liability that involves only raising finance, or interest on another liability such as a lease?** If yes: financing [Req: IFRS 18.59–61, B54(c)].
 6. **Is it a foreign exchange difference?** Classify it in the same category as the item that gave rise to it [Req: IFRS 18.B65].
@@ -126,7 +133,7 @@ To produce the statement, the C3 reconciliation and the expenses-by-nature note 
 |---|---|---|
 | IFRS 18 category | Operating; investing; financing; income taxes; discontinued operations | Statement of profit or loss; C3 and C5 reconciliations |
 | Function | Cost of sales; distribution; administration; other operating line | Face of the statement (by function) |
-| Nature | Depreciation; amortisation; employee benefits (including WPPF); impairment; inventory write-downs; other | IFRS 18.83 note |
+| Nature | Depreciation; amortisation; employee benefits (including WPPF); impairment losses; reversals of impairment losses; inventory write-downs; reversals of inventory write-downs; other | IFRS 18.83 note |
 
 Cash postings need a separate cash-flow tag (operating, investing or financing) that follows IAS 7.34A for interest and dividends (Section 7). The ERP team tests the tags by running the FY2026 worked example through the system and agreeing the output with Section 5 [Rec].
 
@@ -197,6 +204,12 @@ If profit before taxation or profit for the year differs from the IAS 1 amount, 
 2. For each line, show how much goes to each IFRS 18 category (Step 3 of Section 5).
 3. Total each column, and check that the categories add back to the IAS 1 profit.
 
+**Controls before review [Rec].** The preparer confirms, and the reviewer re-performs:
+- **Completeness:** every line of the published IAS 1 statement appears once, and no line is added.
+- **Allocation:** every component of each line is allocated to exactly one category, and each row's categories add up to its IAS 1 amount (for example, other income 130 + 180 = 310).
+- **Agreement:** each IAS 1 amount agrees to the published statement and to the ledger.
+- **Total:** the category totals add up to IAS 1 profit for the year (1,060 in the worked example).
+
 *Worked example: reconciliation in the C3 format (FY2026 figures, Rs million) [Analysis]*
 
 | IAS 1 line | IAS 1 | Operating | Investing | Financing | Tax |
@@ -216,7 +229,7 @@ If profit before taxation or profit for the year differs from the IAS 1 amount, 
 
 ### 6.2 Operating expenses by nature (IFRS 18.83)
 
-**The requirement.** Because Saher presents operating expenses by function, it must disclose in a single note the amounts of depreciation, amortisation, employee benefits, impairment losses and write-downs of inventories, and the amount of each included in each line item [Req: IFRS 18.83]. It must also describe the nature of the expenses included in each function line [Req: IFRS 18.82(b)].
+**The requirement.** Because Saher presents operating expenses by function, it must disclose in a single note the totals of depreciation, amortisation, employee benefits, impairment losses and reversals of impairment losses, and write-downs and reversals of write-downs of inventories [Req: IFRS 18.83(a)]. For each total it must give the amount included in each line item in the operating category, and list any line items outside the operating category that also include part of it [Req: IFRS 18.83(b)]. It must also describe the nature of the expenses included in each function line [Req: IFRS 18.82(b)].
 
 **What is known and what is missing [Analysis].**
 - Totals are known: depreciation 280, amortisation 20, employee benefits 1,150, inventory write-downs 45 (ICAP, 2026, p. 6).
@@ -233,13 +246,20 @@ If profit before taxation or profit for the year differs from the IAS 1 amount, 
 | Amortisation | To be completed | To be completed | To be completed | — | 20 |
 | Employee benefits (including WPPF) | To be completed | To be completed | To be completed | WPPF amount, to be completed | 1,150, plus WPPF if not already included |
 | Write-downs of inventories | 45 | — | — | — | 45 |
-| Impairment losses (IAS 36) | None reported [Assumption] | | | | — |
+| Reversals of inventory write-downs | To be confirmed | | | | None reported [Assumption] |
+| Impairment losses (IAS 36) | To be confirmed | | | | None reported [Assumption] |
+| Reversals of impairment losses (IAS 36) | To be confirmed | | | | None reported [Assumption] |
 
 **Steps [Rec].**
 1. From Phase 2 onwards, tag every depreciation, amortisation and payroll posting with its function.
-2. Confirm with the payroll and tax teams whether the 1,150 includes WPPF, and the WPPF/WWF split of the 70.
-3. Complete the template for FY2027 and FY2028, and reconcile each total to the ledger.
-4. Draft the narrative describing what each function line contains [IFRS 18.82(b)].
+2. **Count WPPF once.** Obtain the payroll and ledger breakdown of the 1,150 and of the 70.
+   - If the 1,150 already includes WPPF, show WPPF inside the 1,150 and do not add it again.
+   - If it does not, add the WPPF part of the 70 to the employee-benefits total, and show it against the WPPF and WWF line.
+   - In both cases, check that the employee-benefits total in the note agrees with the payroll and WPPF ledgers. WWF stays outside employee benefits.
+3. **Document zero items.** For impairment losses, reversals of impairment losses and reversals of inventory write-downs, confirm from the ledger whether there were any. If there were none, record that conclusion in the working paper instead of dropping the rows.
+4. **Check items outside operating.** List any line item outside the operating category that includes part of a total, for example depreciation in a line in another category [IFRS 18.83(b)(ii)]. None is expected for Saher [Assumption].
+5. Complete the template for FY2027 and FY2028, and reconcile each total to the ledger.
+6. Draft the narrative describing what each function line contains [IFRS 18.82(b)].
 
 ### 6.3 Management-defined performance measures (MPMs)
 
@@ -342,6 +362,31 @@ The tax treatment of the gain and any non-controlling interest are not in the as
 | Q2 FY2028 | 31 Dec 2027 | Quarter and six months to 31 Dec 2026 | As Q1, for the quarter and the year to date |
 | Q3 FY2028 | 31 Mar 2028 | Quarter and nine months to 31 Mar 2027 | As Q1, for the quarter and the year to date |
 
+**The C5 reconciliations, report by report [Analysis].** IFRS 18.C5 requires one reconciliation for the comparative period and one for the cumulative comparative period:
+
+| Report | Comparative period (quarter) | Cumulative comparative period (year to date) | Reconciliations needed |
+|---|---|---|---|
+| Q1 FY2028 | 3 months to 30 Sep 2026 | 3 months to 30 Sep 2026 (same period) | One |
+| Q2 FY2028 | 3 months to 31 Dec 2026 | 6 months to 31 Dec 2026 | Two |
+| Q3 FY2028 | 3 months to 31 Mar 2027 | 9 months to 31 Mar 2027 | Two |
+
+*C5 template, prepared once for each period in the table above (Rs million) [Rec]*
+
+| IAS 1 line, as previously presented | IAS 1 amount | Operating | Investing | Financing | Income taxes |
+|---|---:|---:|---:|---:|---:|
+| Revenue | To be completed | | | | |
+| Cost of sales | To be completed | | | | |
+| Distribution costs | To be completed | | | | |
+| Administrative expenses | To be completed | | | | |
+| Other income | To be completed | Scrap sales; disposal gains | Bank and T-bill profit; dividends | | |
+| Other expenses | To be completed | WPPF and WWF; exchange differences on trade payables | | | |
+| Finance costs | To be completed | | | All | |
+| Share of profit of associate | To be completed | | All | | |
+| Taxation | To be completed | | | | All |
+| **Profit for the period** | **Agrees to the IAS 1 interim report** | **Operating profit** | | | |
+
+The allocation follows Section 4.1, and the controls in Section 6.1 apply to each reconciliation. Quarterly amounts are not given in the assignment, so the template is not filled in [Assumption].
+
 **Steps [Rec].**
 1. **Restate the FY2027 quarters first.** Each FY2027 quarter must be re-presented under IFRS 18 before the matching FY2028 quarter is published. The Q1 FY2027 restatement (quarter to 30 September 2026) is therefore needed by the Q1 FY2028 release, earlier than the annual FY2027 restatement.
 2. **Build the template by August 2027,** with the IFRS 18 headings and subtotals from Section 5, Step 6, and the C5 reconciliation in the format of Section 6.1 (paper, Section 10).
@@ -400,7 +445,7 @@ Tick each item when complete and file the evidence listed in Section 10.1. Refer
 | **Phase 1 – Decide (Q3 FY2027)** | | | | |
 | 1 | Loan agreement reviewed; covenant basis (frozen or rolling) and definitions confirmed; lender briefed | Treasurer | 9 | ☐ |
 | 2 | Line-item mapping (Section 4.1) approved by the CFO | Financial Controller | 4 | ☐ |
-| 3 | WWF applicability (industrial establishment; operations outside Sindh) confirmed by tax advisers | Head of Tax | 4 | ☐ |
+| 3 | Applicability of the Sindh Acts to Saher confirmed by tax advisers: "industrial establishment" [Sindh WWF Act 2014, s. 2(g)(vi-a)]; definition of "company" [Sindh WPPF Act 2015, s. 2(b)]; any operations outside Sindh. The classification itself is not reopened unless the advice changes the legal basis | Head of Tax | 4.1 | ☐ |
 | 4 | WPPF in employee benefits confirmed; WPPF/WWF split of the 70 obtained | Head of Tax; Payroll | 6.2 | ☐ |
 | 5 | S.R.O. 2444(I)/2025 filed; legal advice on Companies Act 2017 schedules obtained | Company Secretary | 3 | ☐ |
 | 6 | Roles in this Manual confirmed by the CFO | CFO | 1 | ☐ |
@@ -457,8 +502,8 @@ Meanings are given in plain language for this Manual. The cited paragraph is the
 | IAS 34 | *Interim Financial Reporting*; the standard for Saher's quarterly reports | IAS 34.8 |
 | EBITDA Basis A / Basis B | EBITDA on Saher's current definition (2,145) / rebased on IFRS 18 operating profit (1,965) | Paper §7 |
 | Frozen GAAP / rolling GAAP | A loan clause that keeps the accounting basis at signing / follows changes in standards | Paper §7 |
-| WPPF | Workers' Profit Participation Fund: 5% of profits paid to a fund for workers; an employee benefit | Sindh WPPF Act 2015, s. 3; IAS 19.4(b) |
-| WWF | Workers' Welfare Fund: a levy of 2% of "total income"; not an IAS 12 income tax | Sindh WWF Act 2014, ss. 2(l), 5 |
+| WPPF | Workers' Profit Participation Fund. Under the Sindh Act, a company pays 5% of its profits to a fund for workers; the paper treats it as an employee benefit. Whether the Sindh Act applies to Saher is still to be confirmed (Section 4.1) | Sindh WPPF Act 2015, ss. 2(b), 3(1)(b); IAS 19.4(b); paper §5.1 |
+| WWF | Workers' Welfare Fund. Under the Sindh Act, an industrial establishment pays 2% of its "total income"; the paper treats it as a levy outside IAS 12. Whether the Sindh Act applies to Saher is still to be confirmed (Section 4.1) | Sindh WWF Act 2014, ss. 2(g), 2(l), 5; paper §5.1 |
 
 ---
 
@@ -470,6 +515,10 @@ Meanings are given in plain language for this Manual. The cited paragraph is the
 - IFRS Foundation (2026a) *IFRS 18 Presentation and Disclosure in Financial Statements*, 2026 issued edition (HTML). Paragraphs cited: 41–43, 47, 49, 52–56, 59–61, 67, 69–72, 75, 78, 82–83, 117–125, B33, B42, B45–B47, B54, B65, B25–B26, B116–B117, B119, B141, C1–C8, Appendix A. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html (accessed 16 December 2026).
 - IFRS Foundation (2026b) *IAS 7 Statement of Cash Flows*, 2026 issued edition, as amended by IFRS 18 (HTML). Paragraphs cited: 18(b), 20, 33A, 34A, 64. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html (accessed 16 December 2026).
 - IFRS Foundation (2026c) *IAS 19 Employee Benefits*, 2026 issued edition (HTML), paragraph 4(b). https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html (accessed 16 December 2026).
+- IFRS Foundation (2026e) *IAS 8*, 2026 issued edition (HTML; title not checked). Paragraph 28(f), cited as referred to in IFRS 18.C2; not read separately. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias8.html
+- IFRS Foundation (2026f) *IAS 12 Income Taxes*, 2026 issued edition (HTML). Scope, paragraph 2, as applied in the paper (Section 5.1). https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias12.html (accessed 16 December 2026).
+- IFRS Foundation (2026g) *IAS 28 Investments in Associates and Joint Ventures*, 2026 issued edition (HTML). Paragraph 18, cited as referred to in IFRS 18.C7; not read separately. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias28.html
+- IFRS Foundation (2026h) *IAS 36 Impairment of Assets* and *IFRS 16 Leases*, 2026 issued editions (HTML), referred to by name only, as the source of impairment losses and lease interest. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias36.html; https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs16.html
 - IFRS Foundation (2026d) *IAS 34 Interim Financial Reporting*, 2026 issued edition, as amended by IFRS 18 (HTML). Paragraphs cited: 8, 10, 16A(m), 20(b), 61. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html (accessed 16 December 2026).
 - IFRS 18 transition paper (2026) *From IAS 1 to IFRS 18: What It Means for Saher Distributors Limited*, research paper prepared for the CFO of Saher Distributors Limited (fictional), final version, 16 December 2026. Repository file `paper/ifrs18-paper.md` (cited as "paper, Section n").
 - Securities and Exchange Commission of Pakistan (2025) *Notification S.R.O. 2444(I)/2025*, Islamabad, 12 December 2025, 1 page. https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ (PDF downloaded and read 16 December 2026).
@@ -482,10 +531,11 @@ Meanings are given in plain language for this Manual. The cited paragraph is the
 | 2 | Saher's publication deadlines for quarterly and annual reports | Not in the assignment; legal deadlines not researched | Company Secretary; PSX and Companies Act 2017 requirements |
 | 3 | Saher's GL codes and ERP structure | Not in the assignment | ERP team |
 | 4 | Split of depreciation (280) and employee benefits (1,150) by function; amounts of vehicle depreciation and software amortisation in each line; any IAS 36 impairments | Not in the assignment | Saher's ledger |
-| 5 | Whether the 1,150 includes WPPF; WPPF/WWF split of the 70; WWF applicability to Saher | Not in the assignment (paper, Could Not Verify item 3) | Payroll records; tax adviser |
-| 6 | Loan agreement definitions (EBITDA, finance costs, frozen or rolling GAAP) | Not in the assignment | Loan agreement |
-| 7 | Whether investor briefings are written or oral [IFRS 18.B119] | Not in the assignment | Investor-relations materials |
-| 8 | Tax treatment of the Rs 30m gain and of the EBITDA reconciling items; any NCI | Not in the assignment | Tax computation; group structure |
-| 9 | Companies Act 2017 schedule requirements that may interact with IFRS 18 | Not researched (paper, Could Not Verify item 10) | Legal advice |
+| 5 | Whether the 1,150 includes WPPF; the WPPF/WWF split of the 70; whether the Sindh WWF and WPPF Acts apply to Saher (industrial establishment; registered office; operations outside Sindh) | The statutes were read (paper, Section 5.1); Saher's facts are not in the assignment (paper, Could Not Verify item 3) | Payroll records; tax adviser |
+| 6 | Any reversals of impairment losses or of inventory write-downs, and any IAS 36 impairment, in FY2027 | Not in the assignment | Saher's ledger |
+| 7 | Loan agreement definitions (EBITDA, finance costs, frozen or rolling GAAP) | Not in the assignment | Loan agreement |
+| 8 | Whether investor briefings are written or oral [IFRS 18.B119] | Not in the assignment | Investor-relations materials |
+| 9 | Tax treatment of the Rs 30m gain and of the EBITDA reconciling items; any NCI | Not in the assignment | Tax computation; group structure |
+| 10 | Companies Act 2017 schedule requirements that may interact with IFRS 18 | Not researched (paper, Could Not Verify item 10) | Legal advice |
 
 *Resolved in Draft 2:* IAS 7.64, IAS 34.61, IFRS 18 Appendix A, C3–C6 and B25–B26 were read word for word on 16 December 2026 and are now cited directly.
