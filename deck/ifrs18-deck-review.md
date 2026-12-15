@@ -5,13 +5,15 @@ Sources: final paper (`ba79733`) and final Manual (`4d51527`).
 
 ## 1. Grade history
 
-| Graded area | Round 1 | Round 2 |
-|---|---:|---:|
-| Accuracy and consistency | 9.5 | **9.6** |
-| Fit for the audit committee | 9.4 | **9.5** |
-| Citations and source lines | 9.2 | **9.6** |
-| Visual design and clarity | 9.2 | **9.5** |
-| Completeness and flow | 9.5 | **9.6** |
+| Graded area | Round 1 | Round 2 | Final (Round 3) |
+|---|---:|---:|---:|
+| Accuracy and consistency | 9.5 | 9.6 | **9.6** |
+| Fit for the audit committee | 9.4 | 9.5 | **9.5** |
+| Citations and source lines | 9.2 | 9.6 | **9.7** |
+| Visual design and clarity | 9.2 | 9.5 | **9.5** |
+| Completeness and flow | 9.5 | 9.6 | **9.6** |
+
+ChatGPT's independent review scored Draft 2 at 8.7, 9.0, 8.5, 9.2 and 8.5.
 
 ## 2. Round 1 (Draft 1)
 
@@ -106,5 +108,47 @@ All ten pass-or-fail checks pass:
 **Visual design and clarity – 9.5.** Consistent layouts, 18 pt body text, balanced space, native charts. Slide 6's lower card area and slide 9's middle gap are still slightly open; not worth more text.
 
 **Completeness and flow – 9.6.** Change and timing, impact, preparation, risks and decisions, in that order, with notes that carry a 20-minute talk.
+
+All five areas are at 9.5 or above.
+
+## 4. Round 3: response to the independent ChatGPT review
+
+ChatGPT was given the brief, the paper, the Manual and Draft 2, not Claude's grades. It withdrew its first three findings itself after reading the whole Manual (the WPPF questions on slides 7 and 14 are correctly shown as open: Manual §6.2 and Could Not Verify item 5). Each remaining finding was checked against the paper, the Manual and the assignment.
+
+| # | Finding (severity) | Decision | What was done, or why it was rejected |
+|---|---|---|---|
+| 1 | Covenant denominator lacks the lease-interest qualification (High) | **Accepted** | Paper §7 says the denominator would be 350 if "finance costs" excluded lease interest (60); Manual §9 step 3 asks the Treasurer to check it. Slide 8 now states that 410 includes lease interest and gives 350 as the alternative; notes and source line updated. No new minimum is calculated, because the paper does not give one |
+| 2 | Basis B shown as the IFRS 18.118(b) subtotal without the impairment assumption (Medium) | **Accepted** | Paper §7 marks "no IAS 36 impairment in FY2026" as an assumption. Slide 9 row and notes now carry it |
+| 3 | Slide 14 notes: "none of these items changes the figures" too broad (Medium) | **Accepted** | Notes now say the figures are FY2026 illustrations and some items could change amounts or ratios (for example the finance-cost definition) |
+| 4 | Open items omit the tax effects of EBITDA reconciling items and the WPPF/WWF split (Medium) | **Accepted** | Both are in Manual §13 (items 5 and 9). Added to the slide 14 rows and notes |
+| 5 | Timetable omits the Companies Act 2017 legal advice (Medium) | **Accepted** | Manual §3 Phase 1. Added to slide 13 |
+| 6 | Sources slide abbreviates URLs (Low/Medium) | **Accepted** | Every source now has its own row and full URL. The table no longer fits one slide at 12 pt, so it runs over slides 16 and 17; the deck is now 18 slides, the brief's maximum |
+| 7 | MPM wording: "written public communications" not used consistently; other criteria (Medium, first table) | **Accepted** | Slide 9 uses the full phrase in both rows; notes add that the other IFRS 18.117 conditions must also be met |
+| 8 | WPPF statutory citation incomplete (Low, first table) | **Accepted** | Slide 7 source line now cites ss. 2(b), 2(d), 2(h) and 3(1)(b), as in the paper |
+| 9 | Assignment page range differs between paper (pp. 5–7) and Manual (pp. 5–8) (Low, first table) | **Accepted in part** | Both ranges are right for their own documents (the paper also uses the assignment's KPMG summary; the Manual its required contents). The deck uses the assignment only for Saher's figures, which both documents place at pp. 6–7, so the sources slide now cites pp. 6–7 |
+| 10 | Notes say the finance team "has adopted" the mapping (Low, first table) | **Accepted** | Manual §3 schedules formal approval for Jan–Mar 2027. Slide 6 notes now say the Financial Controller takes the mapping for approval then |
+| — | Check 10 "Partial": repository location not established | **Rejected** | The file is committed at `deck/ifrs18-deck.pptx` (commits `76c2acc`, `1e25e92`). ChatGPT only had the attachment |
+| — | SECP and Sindh Revenue Board PDFs could not be opened independently | **No change** | Not a defect in the deck. Both were downloaded and read for the paper (paper §12); ChatGPT records them as unverified, not disproved |
+
+## 5. Final checks (Draft 3)
+
+All ten pass-or-fail checks pass:
+- **Slides.** 18 (16 main, a two-part sources list, one appendix).
+- **Figures.** 98 distinct numbers in slides, tables and notes; every one appears in the paper or Manual.
+- **Arithmetic.** 1,845 − 180 = 1,665; + 255 = 1,920; − 410 = 1,510; − 450 = 1,060; cash flows net 0.
+- **Notes.** All 18 slides; 2,443 words (within 2,200–2,800).
+- **Rendering.** Every changed slide re-rendered through PowerPoint and inspected; all tables end above the source line (lowest at 5.83 in on a 7.5 in slide); body text 18 pt, tables 16–18 pt, sources tables and source lines 12 pt.
+
+## 6. Evidence for the final grades
+
+**Accuracy and consistency – 9.6.** Every figure verified by script. The covenant now carries both contractual uncertainties (basis and finance-cost definition), and the 1,965 subtotal carries its impairment assumption, as in the paper.
+
+**Fit for the audit committee – 9.5.** The covenant slide now shows the committee the full contractual risk; each impact slide ends with an owner, next step or recommendation.
+
+**Citations and source lines – 9.7.** Pinpoint sources on every factual slide; complete individual URLs with access date; statutory sections match the paper; the assignment page range matches the figures it supports.
+
+**Visual design and clarity – 9.5.** Consistent design and legible text. The sources list now takes two slides, and slides 9, 16 and 17 have some open space below their tables.
+
+**Completeness and flow – 9.6.** The open-items slide now matches the Manual's Could Not Verify list for every Saher-specific item, and the timetable matches Manual §3.
 
 All five areas are at 9.5 or above.
