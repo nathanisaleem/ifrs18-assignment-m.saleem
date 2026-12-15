@@ -5,13 +5,13 @@ Sources: final paper (`ba79733`) and final Manual (`4d51527`).
 
 ## 1. Grade history
 
-| Graded area | Round 1 |
-|---|---:|
-| Accuracy and consistency | 9.5 |
-| Fit for the audit committee | 9.4 |
-| Citations and source lines | 9.2 |
-| Visual design and clarity | 9.2 |
-| Completeness and flow | 9.5 |
+| Graded area | Round 1 | Round 2 |
+|---|---:|---:|
+| Accuracy and consistency | 9.5 | **9.6** |
+| Fit for the audit committee | 9.4 | **9.5** |
+| Citations and source lines | 9.2 | **9.6** |
+| Visual design and clarity | 9.2 | **9.5** |
+| Completeness and flow | 9.5 | **9.6** |
 
 ## 2. Round 1 (Draft 1)
 
@@ -75,3 +75,36 @@ Sources: final paper (`ba79733`) and final Manual (`4d51527`).
 2. Balance white space on slides 7, 9 and 12; trim text on slides 7 and 12.
 3. Raise body text in cards to 18 pt where it fits.
 4. Consider simple icons in the badges for visual rhythm.
+
+## 3. Round 2 (Draft 2)
+
+### Changes
+
+| Round 1 gap | Change |
+|---|---|
+| Sources slide shortened URLs | Slide 16 is now a table: source (body, date), the slides that cite it, and the full URL (all accessed 16 December 2026). It lists only sources the deck cites: IFRS 18; IAS 7, 12, 19 and 34; the IASB news release of 10 December 2026; the S.R.O.; ICAP's Reports of the Boards; the two Sindh Acts; the paper and Manual; and the assignment. The IASB 2024 press release was removed because no slide cites it. IAS 8, 28 and 36 are not cited in the deck, so they are not listed; the paper and Manual hold the complete lists. |
+| Uneven white space; too much text on slides 7 and 12 | Slides 7 and 12: shorter bullets, smaller cards, and a full-width callout (slide 7: the Head of Tax's next step; slide 12: the data gap in the ledger). Slide 11: a "In practice" callout replaces a floating note. Slide 13: "Throughout" moved into a dark band. Slide 9: recommendation moved to the lower third. |
+| Body text at 16 pt | All body text, card text and tables on slides 4, 6, 9, 11, 13 and 14 raised to 18 pt; slide 6 and 13 wording shortened so it fits. A script confirms no non-table text below 18 pt except source lines, slide numbers and the citation tags on slide 3 (12 pt). |
+| No icons | Not added. Numbered badges, chevrons and the timeline already give each slide a visual element; icons would add decoration but no information. |
+
+### Checks re-run
+
+All ten pass-or-fail checks pass:
+- **Figures.** 97 distinct numbers extracted from slides, tables and notes; every one appears in the paper or Manual.
+- **Arithmetic.** Unchanged and reconciling: 1,845 → 1,665 → 1,920 → 1,510 → 1,060; cash flows net 0.
+- **Speaker notes.** 2,299 words on all 17 slides.
+- **Rendering.** All changed slides re-rendered through PowerPoint and inspected: no overflow, no split figures or dates, no overlaps.
+
+### Evidence for the Round 2 grades
+
+**Accuracy and consistency – 9.6.** Every figure verified by script; open points stay open; covenant tied to the loan wording.
+
+**Fit for the audit committee – 9.5.** Less text per slide, each impact slide now ends with an owner, a next step or a recommendation, and slide 15 states five asks.
+
+**Citations and source lines – 9.6.** Pinpoint source line on every factual slide; the sources slide gives body, date, full URL and access date, and maps each source to the slides that cite it.
+
+**Visual design and clarity – 9.5.** Consistent layouts, 18 pt body text, balanced space, native charts. Slide 6's lower card area and slide 9's middle gap are still slightly open; not worth more text.
+
+**Completeness and flow – 9.6.** Change and timing, impact, preparation, risks and decisions, in that order, with notes that carry a 20-minute talk.
+
+All five areas are at 9.5 or above.
