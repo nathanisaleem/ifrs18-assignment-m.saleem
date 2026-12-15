@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Subject:** Analysis of IFRS 18 *Presentation and Disclosure in Financial Statements* and its implications for Saher
-**Status:** Draft 3 for review (Round 3), 16 December 2026
+**Status:** Draft 5 for review (Round 5: WPPF/WWF statutes verified), 16 December 2026
 **Word count:** The 2,000–3,000-word length applies to the written content of Sections 1–11. It excludes tables, the References and the Could Not Verify list.
 **Figures:** Rs million, year ended 30 June 2026, as given in the ICAP assignment brief (ICAP, 2026, pp. 6–7). Saher is a fictional company.
 
@@ -31,15 +31,15 @@ Key messages for the CFO:
 3. **Saher's investor-briefing measures are likely to become audited management-defined performance measures (MPMs)** [Req: IFRS 18.117].
    - Realigning EBITDA to "operating profit before depreciation, amortisation and impairments within the scope of IAS 36" would take it out of the MPM regime [Req: IFRS 18.118(b)].
    - Adjusted profit after tax cannot be quantified until the tax effect of the adjustment is established.
-4. **WPPF and WWF (Rs 70m) remain in operating expenses.** Only IAS 12 income tax belongs in the income taxes category [Req: IFRS 18.67]. The WWF conclusion is provisional until the WWF statute is confirmed (Section 5.1).
-5. **Reported operating cash flow rises by about Rs 220m.**
-   - Interest paid moves to financing activities.
-   - Interest and dividends received move to investing activities [Req: IAS 7.34A].
+4. **WPPF and WWF (Rs 70m) remain in operating expenses** (Section 5.1).
+   - Only IAS 12 income tax belongs in the income taxes category [Req: IFRS 18.67].
+   - The Sindh statutes show that WWF is a levy on accounting-based "total income", and that WPPF is a share of profit for employees. Neither is an IAS 12 income tax.
+5. **Reported operating cash flow rises by about Rs 220m**, as interest paid moves to financing, and interest and dividends received move to investing [Req: IAS 7.34A].
 6. **Action is needed now.** The comparative year began on 1 July 2026, and the first IFRS 18 quarterly report (for the quarter ending 30 September 2027) needs IFRS 18 headings [Req: IFRS 18.C4].
 
 ## 2. Introduction and Background
 
-Saher is a Pakistan Stock Exchange-listed distributor of packaged food and personal care products, headquartered in Karachi. Its year ends on 30 June and it publishes quarterly reports under IAS 34. It currently presents expenses by function and labels a subtotal of Rs 1,845m as "operating profit". In investor briefings it uses EBITDA and "Adjusted profit after tax". Its term loan requires EBITDA of at least four times finance costs (ICAP, 2026, pp. 5–6).
+Saher is a Karachi-based, PSX-listed distributor of packaged food and personal care products. It has a 30 June year-end and reports quarterly under IAS 34. It presents expenses by function, labels Rs 1,845m as "operating profit", uses EBITDA and "Adjusted profit after tax" with investors, and has a term-loan covenant requiring EBITDA of at least four times finance costs (ICAP, 2026, pp. 5–6).
 
 **Why the IASB issued IFRS 18.** When it announced the standard on 9 April 2024, the IASB gave four reasons (IASB, 2024):
 - IAS 1 specified no structure for the income statement.
@@ -47,12 +47,7 @@ Saher is a Pakistan Stock Exchange-listed distributor of packaged food and perso
 - Most companies did not give enough information about their own performance measures.
 - Investor analysis suffered when information was either too summarised or too detailed.
 
-IFRS 18 responds to these problems while keeping much of IAS 1 [IFRS 18.1; IASB, 2024]. It introduces three main changes:
-- defined categories and subtotals in the statement of profit or loss;
-- audited disclosure of management-defined performance measures;
-- stronger rules on aggregating and disaggregating information.
-
-It also amends IAS 7 [Req: IAS 7.18(b), 33A, 34A].
+IFRS 18 responds with defined categories and subtotals, audited disclosure of management-defined performance measures, and stronger rules on grouping information, while keeping much of IAS 1 [IFRS 18.1; IASB, 2024]. It also amends IAS 7 [Req: IAS 7.18(b), 33A, 34A].
 
 ## 3. IFRS 18 Effective Date and Transition Requirements
 
@@ -79,10 +74,7 @@ FY2027 is already under way and must be capable of IFRS 18 restatement. The FY20
 **Transition requirements [Req].**
 - **Retrospective application.** IFRS 18 is applied retrospectively under IAS 8, with relief from the quantitative information in IAS 8.28(f) [IFRS 18.C2].
 - **Annual reconciliation.** For FY2027 (the comparative year), Saher must disclose a reconciliation, line by line, between the restated IFRS 18 amounts and the amounts previously presented under IAS 1 [IFRS 18.C3].
-- **First-year quarterly reports.**
-  - In the FY2028 condensed interim reports, Saher must present each heading it expects to use and the required subtotals, despite IAS 34.10 [IFRS 18.C4].
-  - It must also give line-by-line reconciliations for the comparative and cumulative comparative periods [IFRS 18.C5].
-- **Optional extensions.** The C3 and C5 reconciliations may also be given for the current or earlier periods [IFRS 18.C6].
+- **First-year quarterly reports.** FY2028 interim reports must present the expected IFRS 18 headings and subtotals [IFRS 18.C4], with line-by-line reconciliations for the comparative periods [IFRS 18.C5].
 - **Associate election.** On first application, an entity eligible under IAS 28.18 may change its measurement election for an associate [IFRS 18.C7]. Whether Saher is eligible is not known [Assumption: not eligible; equity method retained].
 
 ## 4. Key Changes Introduced by IFRS 18
@@ -90,13 +82,8 @@ FY2027 is already under way and must be capable of IFRS 18 restatement. The FY20
 **4.1 Five categories.** Income and expenses are classified as operating, investing, financing, income taxes or discontinued operations [Req: IFRS 18.47].
 - **Operating is the residual.** It holds everything not classified elsewhere [IFRS 18.52], including volatile or unusual items [IFRS 18.B42].
 - **Main business activities.** Classification depends on whether the entity invests in assets or provides financing to customers as a main business activity [IFRS 18.49]. That assessment is a matter of fact, not mere assertion [IFRS 18.B33].
-- **Investing** includes income and expenses from:
-  - equity-accounted associates and joint ventures;
-  - cash and cash equivalents;
-  - assets that generate a return individually and largely independently of other resources [IFRS 18.53, 55(a), 56].
-- **Financing** includes:
-  - all income and expenses from liabilities that involve only the raising of finance;
-  - interest expense on other liabilities identified under other IFRS, such as lease interest under IFRS 16 [IFRS 18.59–61, B54(c)].
+- **Investing** covers income and expenses from equity-accounted associates and joint ventures, cash and cash equivalents, and assets that generate a return individually and largely independently [IFRS 18.53, 55(a), 56].
+- **Financing** covers liabilities that involve only raising finance, and interest on other liabilities such as IFRS 16 lease liabilities [IFRS 18.59–61, B54(c)].
 - **Income taxes** contains only the tax expense or income included in profit or loss under IAS 12, and related exchange differences [IFRS 18.67].
 - **Foreign exchange differences** follow the category of the item that gave rise to them [IFRS 18.B65].
 
@@ -105,7 +92,7 @@ FY2027 is already under way and must be capable of IFRS 18 restatement. The FY20
 **4.3 Required line items and operating expenses.**
 - Required line items include revenue, operating expenses, the share of profit of equity-accounted associates, and income tax [Req: IFRS 18.75(a)].
 - Operating expenses are presented by nature, by function, or both, whichever gives the most useful structured summary [IFRS 18.78].
-- An entity presenting by function must disclose, in a single note, totals for depreciation, amortisation, employee benefits, impairment losses and inventory write-downs. The note must show the amount included in each line item [Req: IFRS 18.83].
+- An entity presenting by function must also disclose specified expenses by nature in a single note (Section 9) [Req: IFRS 18.83].
 
 **4.4 Aggregation and disaggregation.** Items are grouped on shared characteristics and disaggregated whenever the resulting information is material. Labels must faithfully represent the items they describe [Req: IFRS 18.41–43].
 
@@ -114,9 +101,7 @@ FY2027 is already under way and must be capable of IFRS 18 restatement. The FY20
 ## 5. Impact on Saher Distributors Limited
 
 **Main business activity [Analysis].**
-- Saher sells goods to retailers and wholesalers. Nothing in the assignment suggests it invests in assets or lends to customers as a main business activity.
-- It therefore applies the general classification rules [IFRS 18.49, B33].
-- [Assumption] If T-bills or bank deposits are managed as part of a treasury business rather than surplus cash, this conclusion should be revisited.
+Saher sells goods. Nothing suggests that investing or lending is a main business activity, so the general rules apply [IFRS 18.49, B33]. [Assumption] If T-bills were managed as a treasury business, this would need revisiting.
 
 **Classification of each component [Analysis]:**
 
@@ -125,7 +110,7 @@ FY2027 is already under way and must be capable of IFRS 18 restatement. The FY20
 | Revenue, cost of sales, distribution, administrative | 18,000 / (14,400) / (1,350) / (620) | Operating | Main trading activities; residual [IFRS 18.52] |
 | Scrap sales | 100 | Operating | Arises from the trading operation; residual [IFRS 18.52] |
 | Gain on disposal of delivery vehicles | 30 | Operating | Vehicles are used in operations and do not generate a return independently; residual, even though unusual [IFRS 18.52, B42] |
-| WPPF and WWF | (70) | Operating | Outside IAS 12, so not income tax [IFRS 18.52, 67]; see Section 5.1 |
+| WPPF and WWF | (70) | Operating | Not IAS 12 income tax: WWF is a levy; WPPF is an employee benefit [IFRS 18.52, 67]; see Section 5.1 |
 | Exchange loss on foreign supplier payable | (25) | Operating | Follows the category of the trade payable that gave rise to it [IFRS 18.B65] |
 | Profit on bank deposits and T-bills | 140 | Investing | Cash and cash equivalents, or assets generating an independent return [IFRS 18.53(b)–(c), 56] |
 | Dividends from listed shares | 40 | Investing | Equity investments generating an independent return [IFRS 18.53(c), B45–B47] |
@@ -138,25 +123,36 @@ FY2027 is already under way and must be capable of IFRS 18 restatement. The FY20
 - The associate (75) and finance costs (410) were already below Saher's subtotal. They now sit in defined categories, and a new subtotal appears: profit before financing and income taxes of Rs 1,920m.
 - Operating margin falls from 10.25% to 9.25% of revenue. This is a change of presentation, not of trading performance.
 
-**5.1 WPPF and WWF: why they stay in operating expenses.**
+**5.1 WPPF and WWF: why they stay in operating.**
 
-The fact that a charge is statutory or linked to profit does not make it income tax under IFRS 18.
-- **The income taxes category is narrow.** It contains only the tax expense or income included in profit or loss *applying IAS 12* [Req: IFRS 18.67]. Anything else is operating by default [Req: IFRS 18.52].
-- **IAS 12's scope.** IAS 12 covers taxes "based on taxable profits" [Req: IAS 12.2]. Two IFRS Interpretations Committee items reproduced with IAS 12 add:
-  - "taxable profit" means a net amount, not a gross amount [IAS 12, note E1: IFRIC Update, March 2006];
-  - whether a charge is an income tax depends on its basis of calculation under the relevant tax rules [IAS 12, note E3: IFRIC Update, July 2012, agenda decision].
-- **ICAP's guidance.** ICAP's Accounting Standards Board describes WWF and WPPF as "levies applicable" under their own statutes. It states that its IAS 12 guidance does not change how those levies are calculated (ICAP ASB, 2024, p. 9, para E2). The guidance does not classify WWF as an IAS 12 income tax, but it does not expressly rule on the point either.
-- **WPPF** is a share of profits payable to workers. It is an employee cost by nature, not a tax on the company [Analysis; statute not reviewed].
-- **Saher's current treatment.** Saher already presents both charges within operating profit, separately from "Taxation", so keeping them in operating is consistent [Analysis].
+**The rule [Req].**
+- The income taxes category holds only tax expense recognised under IAS 12; everything else falls into operating [IFRS 18.67, 52].
+- IAS 12 covers taxes "based on taxable profits" [IAS 12.2]. That means a net amount [IAS 12, note E1: IFRIC Update, March 2006], and the basis of calculation under the tax rules decides [IAS 12, note E3: IFRIC Update, July 2012, agenda decision].
+- A statutory charge linked to profit is therefore not automatically an income tax.
+- ICAP's Accounting Standards Board calls both charges "levies applicable" under their own statutes, without ruling on their IAS 12 status (ICAP ASB, 2024, p. 9, para E2).
 
-**Limitation.** We have not verified three things:
-- the current WWF statute: its rate, its base, and whether the federal ordinance or a provincial law applies to a Karachi company;
-- any definitive ICAP or SECP ruling on whether WWF is within IAS 12;
-- the split of the Rs 70m between WPPF and WWF.
+**WWF: the statute [Req].**
+- Every industrial establishment in Sindh with total income of at least Rs 500,000 must pay 2% of its total income to the Fund, through the Sindh Revenue Board [Sindh WWF Act 2014, s. 5(1)–(2)].
+- "Total income" is the profit as per accounts or the income declared in the tax return, whichever is higher. Where no return is required, it is 4% of receipts [s. 2(l)].
 
-If Saher's WWF were found to be computed on taxable profits and accounted for under IAS 12, it would move to income taxes. Operating profit and IFRS 18-based EBITDA would then rise by the WWF amount, which the assignment does not give.
+**WWF: analysis [Analysis].**
+- The base is not taxable profit as the tax rules determine it. It is at least accounting profit, and it can be a percentage of gross receipts.
+- Applying note E3, this points away from IAS 12.
+- WWF is also paid into a welfare fund *in addition to* income tax.
+- WWF is therefore a levy outside IAS 12, and belongs in operating.
 
-**Watch item.** In December 2026 the IASB published an Exposure Draft. It proposes that tax charges imposed by a government "as a direct substitute for income taxes" be classified in the income taxes category. Comments close on 9 April 2027 (IASB, 2026a; 2026b). WWF appears to be charged *in addition to* income tax, not instead of it, so the proposal looks unlikely to capture it [Analysis]. The outcome should be monitored.
+**WPPF: the statute [Req].** Companies pay 5% of their "profits" (net profits attributable to their operations) into a fund for workers, meaning employees with at least six months' service [Sindh Companies Profits (Workers' Participation) Act 2015, ss. 2(d), 2(h), 3(1)(b)].
+
+**WPPF: analysis [Analysis].**
+- WPPF is a share of profit for employees, not a payment to government, so it cannot be an IAS 12 income tax.
+- IAS 19 covers benefits provided "under legislative requirements" [IAS 19.4(b)], and it covers profit-sharing payments [IAS 19.19].
+- WPPF is therefore a short-term employee benefit, and it belongs in the employee-benefits total in the IFRS 18.83 note. The assignment does not say whether the Rs 1,150m already includes it.
+
+**Remaining judgements.** These are judgements, not gaps in the legal facts:
+- Saher is a distributor. It falls within the WWF definition of "industrial establishment" if the Sindh Shops and Commercial Establishments Act 2015 applies to it [s. 2(g)(vi-a)]. This is likely, but should be confirmed with tax advisers.
+- If Saher has any operations outside Sindh, other provincial or federal law could also be relevant. The assignment does not say.
+
+**Watch item.** A December 2026 IASB Exposure Draft would move government charges imposed "as a direct substitute for income taxes" into the income taxes category. Comments close on 9 April 2027 (IASB, 2026a; 2026b). WWF is charged in addition to income tax, so it is unlikely to be caught [Analysis].
 
 ## 6. Restated Statement of Profit or Loss – Illustrative Analysis
 
@@ -184,7 +180,7 @@ If Saher's WWF were found to be computed on taxable profits and accounted for un
 | Taxation | (450) | Income taxes |
 | **Profit for the year** | **1,060** | IFRS 18.69(c) |
 
-Showing the former "other income" and "other expenses" components on separate lines avoids an uninformative "other" label [IFRS 18.41–43]. Whether each is material enough for its own line is a judgement for management [Rec].
+Separate lines replace the uninformative "other" labels [IFRS 18.41–43]; materiality of each line is management's judgement [Rec].
 
 **Reconciliation from IAS 1 to IFRS 18, in the format IFRS 18.C3 requires for the comparative year (Rs million)**
 
@@ -219,14 +215,17 @@ Showing the former "other income" and "other expenses" components on separate li
 
 [Assumption] No IAS 36 impairment is reported for FY2026. On that assumption, Basis B equals the IFRS 18.118(b) subtotal. Inventory write-downs (45) arise under IAS 2, not IAS 36, so they are not added back.
 
-**The presentation change does not automatically change the covenant.** Which basis applies depends on the loan agreement, which we have not seen. There are three possibilities:
-1. **Frozen-GAAP clause**: the covenant stays calculated on the IAS 1 basis (Basis A). No change in compliance, but Saher would need to keep a parallel calculation.
-2. **Rolling-GAAP reference to "operating profit"**: EBITDA follows the IFRS 18 figure (Basis B). Cover falls by 0.44x.
-3. **Covenant defines its own components**: compliance depends on those components, not on the face of the statement.
+**The presentation change does not automatically change the covenant.** Which basis applies depends on the loan agreement, which we have not seen:
+1. **Frozen-GAAP clause:** the covenant stays on the IAS 1 basis (Basis A), with a parallel calculation.
+2. **Rolling-GAAP reference to "operating profit":** EBITDA follows IFRS 18 (Basis B), and cover falls by 0.44x.
+3. **Self-defined components:** compliance follows the contract's own definitions.
 
-The definition of "finance costs" also matters. If lease interest (60) were excluded, the denominator would be Rs 350m.
+If "finance costs" excluded lease interest (60), the denominator would be Rs 350m.
 
-**Sensitivity [Analysis].** Under Basis B, the covenant is breached if finance costs exceed Rs 491m (1,965 ÷ 4), or if EBITDA falls by more than 16.5% at current finance costs (325 ÷ 1,965). Under Basis A the equivalent finance-cost threshold is Rs 536m.
+**Sensitivity [Analysis].** These thresholds assume one variable changes while the other is held constant.
+- Under Basis B, with EBITDA unchanged, the covenant is breached if finance costs exceed Rs 491.25m (1,965 ÷ 4).
+- Under Basis B, with finance costs unchanged, it is breached if EBITDA falls by more than 16.5% (325 ÷ 1,965).
+- Under Basis A, the finance-cost threshold is Rs 536.25m (2,145 ÷ 4).
 
 ## 8. Management-Defined Performance Measures (MPMs)
 
@@ -235,37 +234,27 @@ The definition of "finance costs" also matters. If lease interest (60) were excl
 - it communicates management's view of an aspect of the entity's financial performance as a whole;
 - it is not listed in paragraph 118 and not specifically required by IFRS.
 
-Further rules:
-- A subtotal used in public communications is presumed to communicate management's view [IFRS 18.119]. That presumption can be rebutted only with reasonable and supportable information [IFRS 18.120].
-- Oral communications, transcripts and social media posts do not count as public communications [IFRS 18.B119].
-- Ratios are not MPMs, although their numerators can be [IFRS 18.B116–B117].
+Use in public communications creates a rebuttable presumption that the measure communicates management's view [IFRS 18.119–120]. Oral communications, transcripts and social media posts are excluded [IFRS 18.B119], and ratios are not MPMs [IFRS 18.B116–B117].
 
-For each MPM, Saher must disclose, in a single note [IFRS 18.122–123]:
-- what aspect of performance it communicates and why it is useful;
-- how it is calculated;
-- a reconciliation to the most directly comparable IFRS subtotal;
-- the income tax effect and non-controlling-interest effect of each reconciling item.
-
-Changes to an MPM require an explanation and, unless impracticable, restated comparatives [IFRS 18.124–125].
+For each MPM, a single note must explain the measure and why it is useful, how it is calculated, and its reconciliation to the most directly comparable IFRS subtotal. The reconciliation must show the tax and non-controlling-interest effect of each item [IFRS 18.122–123]. Changes require an explanation and, unless impracticable, restated comparatives [IFRS 18.124–125].
 
 **Application to Saher [Analysis].**
 
-| Measure | MPM? | Reasoning |
-|---|---|---|
-| EBITDA on the current basis (1,845 + 300) | **Likely yes**, if it appears in written investor materials | Its starting point (the IAS 1 subtotal) is not a subtotal listed in IFRS 18.118 |
-| EBITDA realigned to "operating profit before D&A and IAS 36 impairments" (1,965) | **No** | Listed in IFRS 18.118(b) |
-| Adjusted profit after tax (profit for the year excluding the gain on vehicle disposals, net of tax) | **Likely yes** | A subtotal reflecting management's view; not listed in IFRS 18.118 |
-| EBITDA ÷ finance costs (covenant ratio) | No (it is a ratio) | IFRS 18.B117; its EBITDA numerator could still be an MPM |
+| Measure | (a) Public written communication? | (b) Management's view of performance? | (c) Not listed in IFRS 18.118? | Conclusion |
+|---|---|---|---|---|
+| EBITDA, current basis (1,845 + 300) | Unknown: used in investor briefings, but whether these are written or oral is not given [B119] | Presumed yes, unless rebutted [119–120] | Yes: built on the IAS 1 subtotal, which is not listed | MPM **if** (a) is met |
+| EBITDA realigned to "operating profit before D&A and IAS 36 impairments" (1,965) | As above | As above | **No**: listed in 118(b) | Not an MPM |
+| Adjusted profit after tax | As above | Presumed yes | Yes | MPM **if** (a) is met |
+| EBITDA ÷ finance costs (covenant ratio) | — | — | — | Not an MPM: a ratio [B117], though its EBITDA numerator may be |
 
 **Adjusted profit after tax: not quantified.** Saher defines this measure as profit for the year excluding the gain on disposal of vehicles, net of tax (ICAP, 2026, p. 6). Calculating it requires the tax effect of the Rs 30m gain.
 - IFRS 18 requires that tax effect to be determined at the applicable statutory rate, by a reasonable pro rata allocation, or by another more appropriate method, and the method to be disclosed [Req: IFRS 18.123(d)–(e), B141].
 - The assignment gives neither the gain's tax treatment nor a rate, and using Saher's overall tax-to-profit ratio would be an untested assumption. **This paper therefore does not present an adjusted profit after tax figure.** Any non-controlling-interest effect is also unknown.
 
 **Adjusted performance before tax [Analysis].**
-- The adjustment is Rs 30m before tax.
-- That is 2.0% of profit before taxation (30 ÷ 1,510) and 1.8% of IFRS 18 operating profit (30 ÷ 1,665).
-- Excluding the gain gives Rs 1,480m on a profit-before-tax basis and Rs 1,635m on an operating-profit basis.
-- These are illustrative calculations, not measures Saher reports. If published, they would themselves be MPMs.
+- The Rs 30m pre-tax adjustment is 2.0% of profit before taxation (30 ÷ 1,510) and 1.8% of operating profit (30 ÷ 1,665).
+- Excluding it gives Rs 1,480m and Rs 1,635m respectively.
+- These are illustrations, not Saher measures; if published, they would be MPMs.
 
 The required reconciliation would take this form:
 
@@ -302,10 +291,8 @@ Saher must also describe the nature of expenses in each function line [IFRS 18.8
 | Dividends paid (300) | Financing | Financing | nil |
 | **Net** | | | **+220** |
 
-- Reported operating cash flow rises by Rs 220m.
-- Investing cash flow rises by Rs 175m and financing cash flow falls by Rs 395m.
-- The net change in cash is unchanged (+220 + 175 − 395 = 0).
-- The reconciliation will start from Rs 1,665m (operating profit) instead of Rs 1,510m (profit before taxation).
+- Operating cash flow rises by Rs 220m, investing by Rs 175m, and financing falls by Rs 395m; the net change in cash is nil (+220 + 175 − 395 = 0).
+- The reconciliation will start from operating profit of Rs 1,665m. Saher currently chooses to start from profit before taxation, Rs 1,510m (ICAP, 2026, p. 6).
 
 ## 10. Recommendations and Action Plan for the CFO
 
@@ -314,7 +301,7 @@ Priority 1 items are time-critical: they affect FY2027, the comparative year alr
 | # | Priority | Action [Rec] | Suggested owner | Why | Timing |
 |---|---|---|---|---|---|
 | 1 | **1** | Review the term-loan agreement: is the accounting basis frozen or rolling, and how are EBITDA and finance costs defined? Brief the lender early | Treasurer | Headroom could fall from Rs 505m to Rs 325m | Q3 FY2027 |
-| 2 | **1** | Approve the line-item categorisation (Section 5). Obtain the WWF statute and a tax adviser's view to confirm the WWF treatment | Financial Controller; Head of Tax | Basis for every restatement; WWF conclusion is provisional | Q3 FY2027 |
+| 2 | **1** | Approve the line-item categorisation (Section 5). Confirm with tax advisers that Saher falls within the Sindh WWF Act, and whether it has operations outside Sindh. Include WPPF in the employee-benefits note | Financial Controller; Head of Tax | Basis for every restatement; WWF applicability | Q3 FY2027 |
 | 3 | **1** | Configure the chart of accounts to capture categories and to split depreciation and employee benefits by function | Financial Controller; ERP team | IFRS 18.83 note; FY2027 comparatives | By 30 Jun 2027 |
 | 4 | 2 | Decide the future of EBITDA and Adjusted PAT: realign EBITDA to IFRS 18.118(b), or keep it and accept MPM disclosure. Choose a B141 tax-effect method | CFO; Investor Relations | Avoid unaudited, inconsistent measures | Before Q1 FY2028 |
 | 5 | 2 | Prepare the Q1 FY2028 interim template with IFRS 18 headings and the C5 reconciliations | Financial Reporting Manager | IFRS 18.C4–C5 | By Aug 2027 |
@@ -329,7 +316,7 @@ IFRS 18 does not change Saher's profit for the year (Rs 1,060m). It does change 
 - A new "profit before financing and income taxes" subtotal of Rs 1,920m appears.
 - Operating cash flow rises by about Rs 220m.
 
-The commercial risk lies in the covenant, whose wording decides whether cover is 5.23x or 4.79x, and in the investor measures, which become audited MPMs unless realigned. The WWF classification and the covenant definition remain open, and both depend on documents Saher can obtain. The comparative year is already running, so these decisions, the loan review and the system changes should start now.
+The commercial risk lies in the covenant, whose wording decides whether cover is 5.23x or 4.79x, and in the investor measures, which become audited MPMs unless realigned. The covenant definition remains open and depends on the loan agreement. The comparative year is already running, so these decisions, the loan review and the system changes should start now.
 
 ---
 
@@ -338,6 +325,9 @@ The commercial risk lies in the covenant, whose wording decides whether cover is
 - IFRS Foundation (2026a) *IFRS 18 Presentation and Disclosure in Financial Statements*, 2026 issued edition (HTML). Paragraphs cited: 1, 41–43, 47, 49, 52–56, 59–61, 67, 69–72, 75, 78, 82–83, 117–125, B33, B42, B45–B47, B54, B65, B116–B117, B119, B141, C1–C8. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs18.html (accessed 16 December 2026).
 - IFRS Foundation (2026b) *IAS 7 Statement of Cash Flows*, 2026 issued edition, as amended by IFRS 18 (HTML). Paragraphs cited: 18(b), 20, 33A, 34A. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html (accessed 16 December 2026).
 - IFRS Foundation (2026c) *IAS 12 Income Taxes*, 2026 issued edition (HTML): paragraph 2; editorial notes E1 (IFRIC Update, March 2006) and E3 (IFRIC Update, July 2012, agenda decision). https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias12.html (accessed 16 December 2026).
+- IFRS Foundation (2026d) *IAS 19 Employee Benefits*, 2026 issued edition (HTML), paragraphs 4(b), 8 and 19. https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias19.html (accessed 16 December 2026).
+- Government of Sindh (2015, as amended) *Sindh Workers Welfare Fund Act, 2014* (Sindh Act No. XXXIII of 2015), as amended up to the Sindh Workers Welfare Fund (Amendment) Act, 2021 (assented 26 September 2022). Sections 2(g), 2(l) and 5; printed pages Sindh 673–678. Sindh Revenue Board copy: https://www.srb.gos.pk/srb/wp-content/uploads/2020/07/ARM-7.pdf (accessed 16 December 2026).
+- Government of Sindh (2016, as amended) *Sindh Companies Profits (Workers' Participation) Act, 2015* (Sindh Act No. XVIII of 2016), sections 2(d), 2(h) and 3(1)(b). Sindh Revenue Board copy: https://www.srb.gos.pk/srb/wp-content/uploads/2020/07/ARM-11.pdf (accessed 16 December 2026).
 - IASB (2024) "New IFRS Accounting Standard will aid investor analysis of companies' financial performance", press release, 9 April 2024. https://www.ifrs.org/news-and-events/news/2024/04/new-ifrs-accounting-standard-will-aid-investor-analysis-of-companies-financial-performance/ (accessed 16 December 2026).
 - IASB (2026a) "IASB proposes amendments to IFRS 18 on the presentation of tax charges that substitute for income taxes", news release, 10 December 2026. https://www.ifrs.org/content/ifrs/home/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges.html (accessed 16 December 2026).
 - IASB (2026b) Project page, *Presentation of Tax Charges that Substitute for Income Taxes* (Exposure Draft published December 2026; comments close 9 April 2027). https://www.ifrs.org/content/ifrs/home/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18.html (accessed 16 December 2026; ED text itself not read).
@@ -352,7 +342,7 @@ The commercial risk lies in the covenant, whose wording decides whether cover is
 |---|---|---|---|
 | 1 | — | *Resolved in Draft 3:* ICAP *Reports of the Boards 2025*, pp. 162–163, opened and cited directly | — |
 | 2 | KPMG Pakistan *Accounting newsletter Q4 2025* | Not located. No longer relied on, because the S.R.O. itself is cited | — |
-| 3 | Current WWF statute (rate, base, federal vs Sindh law) and any definitive ICAP or SECP view on whether WWF is within IAS 12 | Statute text not read (only an unofficial copy found, which could not be opened). Court rulings on the nature of WWF are reported in secondary sources only and are not relied on | Official statute text; tax adviser's opinion |
+| 3 | Whether Saher is an "industrial establishment" under the Sindh WWF Act (via the Sindh Shops and Commercial Establishments Act 2015), and whether it operates outside Sindh; whether the Rs 1,150m of employee benefits includes WPPF | The statutes themselves were verified in Draft 5 (Sindh Revenue Board copies). Saher-specific facts are not in the assignment. Court rulings on WWF are reported only in secondary sources and are not relied on | Tax adviser's confirmation; Saher's ledger |
 | 4 | Split of the Rs 70m between WPPF and WWF | Not in the assignment | Saher's ledger |
 | 5 | Text of the IASB Exposure Draft (reference number not confirmed), including its proposed effective date and examples | News and project pages read; neither states an effective date or gives examples; ED PDF could not be extracted | ED PDF |
 | 6 | Loan agreement definitions (EBITDA, finance costs, frozen or rolling GAAP) | Not in the assignment | Saher's loan agreement |
